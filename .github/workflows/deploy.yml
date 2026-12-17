@@ -46,6 +46,6 @@ jobs:
           timeout: 300000
           local-dir: ./out/
           # Must match the domain’s real web root on the host (not a similarly named folder).
-          # Hostinger domain-scoped FTP user → public_html/
-          server-dir: ./public_html/
+          # Hostinger domain-scoped FTP user is already chrooted to public_html/
+          server-dir: ./
           log-level: standard
