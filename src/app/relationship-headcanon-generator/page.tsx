@@ -159,13 +159,15 @@ export default function RelationshipHeadcanonGeneratorPage() {
                 A
               </span>
               relationship headcanon describes how two characters interact,
-              behave, or feel about each other beyond what is officially shown. This tool is also known as a ship headcanon generator for fandom writers.
+              behave, or feel about each other beyond what is officially shown. This tool is also known as a ship headcanon generator for fandom writers. Ship prompts land better after these{" "}
+              <Link href="/blog/relationship-headcanons/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">relationship headcanon examples</Link>.
             </p>
             <p className="text-slate-700 text-base sm:text-lg leading-relaxed font-normal">
               Fans use relationship headcanons to explore emotional dynamics, hidden
               connections, and unique character interactions. For results focused entirely on platonic dynamics,
               the <Link href="/friendship-headcanon-generator/" className="font-semibold text-[var(--color-primary)] hover:underline decoration-2 underline-offset-4 transition-colors">friendship headcanon generator</Link> focuses
-              specifically on loyalty, found family, and shared history between characters.
+              specifically on loyalty, found family, and shared history between characters. Family bonds need a different tone, closer to{" "}
+              <Link href="/sibling-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">sibling dynamics</Link>.
             </p>
           </div>
         </div>

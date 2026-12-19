@@ -127,11 +127,14 @@ export default function CharacterHeadcanonGeneratorPage() {
             <p>
               A character headcanon generator creates personalized ideas and
               interpretations for any fictional character. It takes a name you
-              provide and builds unique traits, habits, and backstory details around them. It is especially useful for original characters (OCs) who have no established canon to draw from.
+              provide and builds unique traits, habits, and backstory details around them. It is especially useful for original characters (OCs) who have no established canon to draw from. Writing for your own creation instead? Use{" "}
+              <Link href="/oc-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanons for original characters</Link>.
             </p>
             <p>
               Unlike random generators, this tool makes every result feel personal
-              by weaving the character&apos;s name directly into the output.
+              by weaving the character&apos;s name directly into the output. New to the method? Read{" "}
+              <Link href="/blog/how-to-write-headcanons/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">how to write headcanons</Link>{" "}
+              first.
             </p>
           </div>
         </div>

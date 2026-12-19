@@ -102,13 +102,16 @@ export default function FriendshipHeadcanonGeneratorPage() {
               Platonic bonds are built on history, not declaration. Two characters who have been through something together
               develop a private language — shared signals, running jokes, the specific way one of them always knows when
               the other is struggling. This tool generates those moments. The kind of friendship detail that makes
-              a character feel real on the page.
+              a character feel real on the page. Platonic bonds differ from romance, as these{" "}
+              <Link href="/blog/relationship-headcanons/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">relationship headcanons</Link>{" "}
+              show.
             </p>
             <p>
               It works for any type of platonic dynamic — best friends, found family, rival-to-friends arcs, childhood
               bonds that survived distance and time. Enter two names from any fandom: anime, fantasy, Marvel, original
               fiction, AO3 ships with a platonic read, Discord RP characters. The results focus on loyalty, shared
-              history, and the quiet weight of trust.
+              history, and the quiet weight of trust. Friends who act like family sit close to{" "}
+              <Link href="/sibling-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">sibling headcanons</Link>.
             </p>
           </div>
 

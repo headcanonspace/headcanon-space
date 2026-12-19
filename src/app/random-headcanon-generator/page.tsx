@@ -168,7 +168,9 @@ export default function RandomHeadcanonGeneratorPage() {
           <div className="text-center mb-16 max-w-[760px] mx-auto">
             <h2 className="section__h2">Who Uses the Random Headcanons Generator?</h2>
             <p className="section__lead">
-              Sometimes the best starting point is one you didn't choose. These randomly generated headcanons are useful when you need an idea fast and don't want to start from zero.
+              Sometimes the best starting point is one you didn't choose. These randomly generated headcanons are useful when you need an idea fast and don't want to start from zero. Blank page? Browse{" "}
+              <Link href="/blog/headcanon-ideas/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanon ideas by theme</Link>{" "}
+              for a direction.
             </p>
           </div>
 
@@ -224,7 +226,8 @@ export default function RandomHeadcanonGeneratorPage() {
                   Anyone with 30 seconds and writer's block
                 </h3>
                 <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[var(--color-ink-3)]">
-                  No setup. No fields to fill. One click gives you something to work with. The best ideas are the ones that surprise you.
+                  No setup. No fields to fill. One click gives you something to work with. The best ideas are the ones that surprise you. Keep prompts believable by checking{" "}
+                  <Link href="/blog/headcanon-vs-canon/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanon against canon</Link>.
                 </p>
               </div>
             </div>

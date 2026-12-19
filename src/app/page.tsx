@@ -182,7 +182,7 @@ export default function HomePage() {
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 4h12M2 8h8M2 12h10" stroke="#4f46e5" strokeWidth="1.3" strokeLinecap="round"/></svg>
                 </div>
                 <div>
-                  <strong className="block text-sm font-medium" style={{ color: "var(--color-text)", marginBottom: "2px" }}>Four generator types</strong>
+                  <strong className="block text-sm font-medium" style={{ color: "var(--color-text)", marginBottom: "2px" }}>Seven generator types</strong>
                   <span className="text-[13px]" style={{ color: "var(--color-ink-3)" }}>Access character, relationship, scenario, and random ideas in one place.</span>
                 </div>
               </div>
@@ -257,7 +257,7 @@ export default function HomePage() {
               <p>Anime, Marvel, DC, fantasy novels, video games, original fiction. Enter any character name and the tool adapts to fit.</p>
             </div>
             <div className="usecase-item">
-              <h3>Four generator types in one place</h3>
+              <h3>Seven generator types in one place</h3>
               <p>Character traits, relationship dynamics, scenario settings, and random ideas, all available without switching between different tools.</p>
             </div>
             <div className="usecase-item">
@@ -354,7 +354,8 @@ export default function HomePage() {
               The source material never officially confirms these details.
             </p>
             <p>
-              Fans use headcanons to fill in the gaps canon leaves open.
+              Fans use headcanons to fill gaps{" "}
+              <Link href="/blog/headcanon-vs-canon/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">canon leaves open</Link>.
               This headcanon generator gives you a starting point when the blank page is the hardest part.
             </p>
 
@@ -413,7 +414,9 @@ export default function HomePage() {
                 <h3>Creative writers and OC developers</h3>
                 <p>
                   Original characters need specificity to feel real.
-                  Use this to find the one contradiction that defines your OC, the detail that makes them unforgettable.
+                  Use this to find the one contradiction that defines your OC, the detail that makes them unforgettable. Original-character writers can build{" "}
+                  <Link href="/oc-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanons for an OC</Link>{" "}
+                  with a name and backstory.
                 </p>
               </div>
             </div>
@@ -627,7 +630,7 @@ export default function HomePage() {
           <h2 className="section__h2">Built for Fanfiction, Roleplay, and Fandom Writing</h2>
           <div className="space-y-4 mt-6" style={{ fontSize: "16px", color: "var(--color-ink-3)", lineHeight: 1.8 }}>
             <p>
-              This site has four specialized tools for fandom writing.
+              This site has seven specialized tools for fandom writing.
               The{" "}
               <Link href="/character-headcanon-generator/">
                 character-focused generator
@@ -653,7 +656,9 @@ export default function HomePage() {
               <Link href="/random-headcanon-generator/">
                 random headcanon generator
               </Link>{" "}
-              delivers instant ideas with no input needed.
+              delivers instant ideas with no input needed. Found-family stories work better with{" "}
+              <Link href="/sibling-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">sibling and family dynamics</Link>{" "}
+              than romance prompts.
             </p>
           </div>
         </div>

@@ -116,7 +116,8 @@ export default function SiblingHeadcanonGeneratorPage() {
           
           <div className="space-y-4 mt-6 text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">
             <p>
-              Sibling bonds carry something no other relationship does: shared history that neither person chose. The same childhood, the same rooms, the same parents.
+              Sibling bonds carry something no other relationship does: shared history that neither person chose. The same childhood, the same rooms, the same parents. Sibling bonds differ from{" "}
+              <Link href="/friendship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">friendship headcanons</Link>: history is shared, not chosen.
             </p>
 
             <div className="prose-callout">
@@ -124,7 +125,8 @@ export default function SiblingHeadcanonGeneratorPage() {
             </div>
 
             <p>
-              It works for any sibling dynamic: the protective older sibling, the rival siblings who compete about everything, the estranged pair where distance changed something that used to be easy, the found family bond that formed through crisis rather than blood. Enter two names from any fandom, like anime, Marvel, fantasy, or AO3 ships with a sibling read, and get family-focused headcanon ideas instantly.
+              It works for any sibling dynamic: the protective older sibling, the rival siblings who compete about everything, the estranged pair where distance changed something that used to be easy, the found family bond that formed through crisis rather than blood. Enter two names from any fandom, like anime, Marvel, fantasy, or AO3 ships with a sibling read, and get family-focused headcanon ideas instantly. More family sparks live in these{" "}
+              <Link href="/blog/headcanon-ideas/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanon ideas</Link>.
             </p>
           </div>
 

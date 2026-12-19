@@ -178,11 +178,14 @@ export default function ScenarioHeadcanonGeneratorPage() {
           <div className="space-y-4" style={{ fontSize: "16px", color: "var(--color-ink-3)", lineHeight: 1.8 }}>
             <p>
               A scenario headcanon explores how characters behave or what happens
-              within a specific situation or setting.
+              within a specific situation or setting. Coffee-shop, school, and modern AU setups start from{" "}
+              <Link href="/blog/headcanon-ideas/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">scenario headcanon ideas</Link>.
             </p>
             <p>
               Fans use scenario-based ideas to build stories, create prompts, and
-              explore different environments.
+              explore different environments. Pair scenes need chemistry, so try{" "}
+              <Link href="/relationship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">relationship headcanon prompts</Link>{" "}
+              next.
             </p>
           </div>
         </div>

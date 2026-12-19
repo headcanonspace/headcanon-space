@@ -102,10 +102,13 @@ export default function OCHeadcanonGeneratorPage() {
           <h2 className="section__h2">What Is an OC Headcanon Generator?</h2>
           <div className="space-y-4 text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">
             <p>
-              OC stands for original character - a character you created, not one that exists in published source material. Unlike canon characters, OCs have no official traits, no confirmed backstory, no fandom consensus to fall back on. Every detail has to come from somewhere. This tool gives you that somewhere - a specific behavior, habit, or secret to start from.
+              OC stands for original character - a character you created, not one that exists in published source material. Unlike canon characters, OCs have no official traits, no confirmed backstory, no fandom consensus to fall back on. Every detail has to come from somewhere. This tool gives you that somewhere - a specific behavior, habit, or secret to start from. Canon characters follow source facts; see{" "}
+              <Link href="/blog/headcanon-vs-canon/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">headcanon versus canon</Link>{" "}
+              for the line.
             </p>
             <p>
-              The blank page problem hits hardest with original characters. You know your OC exists but you do not yet know what makes them specific. One concrete detail - the way they hold a cup, the thing they always say when they are nervous, the habit they developed after something they never talk about - unlocks everything else.
+              The blank page problem hits hardest with original characters. You know your OC exists but you do not yet know what makes them specific. One concrete detail - the way they hold a cup, the thing they always say when they are nervous, the habit they developed after something they never talk about - unlocks everything else. Pair your OC with another character using{" "}
+              <Link href="/relationship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">relationship headcanon prompts</Link>.
             </p>
           </div>
 
