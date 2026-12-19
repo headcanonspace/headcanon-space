@@ -205,7 +205,14 @@ export default function HowToWriteHeadcanonsPage() {
             blurry. A strong headcanon focuses on clear, sharp details. You want
             to make your readers nod in agreement. Let us explore how you can
             write headcanons that feel real. We will guide you through each step
-            of the writing process.
+            of the writing process. A headcanon is{" "}
+            <Link
+              href="/blog/what-is-a-headcanon/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              your own reading of a character
+            </Link>
+            , not a fact from the story.
           </p>
         </section>        {/* Section 1 - Redesigned as a Premium Editorial Block */}
         <section className="space-y-5 mb-12 relative pl-0 md:pl-6 border-l-0 md:border-l-2 border-slate-100">
@@ -340,7 +347,14 @@ export default function HowToWriteHeadcanonsPage() {
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base">
             Pick a simple, everyday scenario. Place your character at a crowded
             dinner party. Or place them in a quiet, tense waiting room. How does
-            their habit show up in that space?
+            their habit show up in that space? A clear setting helps, so browse{" "}
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              scenario ideas for headcanons
+            </Link>{" "}
+            before you write the scene.
           </p>
 
           {/* Premium Scenario Sandbox Panel */}
@@ -459,8 +473,14 @@ export default function HowToWriteHeadcanonsPage() {
           </div>
 
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base">
-            These small, shared moments build deep emotional bonds. If you need
-            more ship dynamics, use our{" "}
+            These small, shared moments build deep emotional bonds. Pair dynamics need proof, and these{" "}
+            <Link
+              href="/blog/relationship-headcanons/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              relationship headcanon examples
+            </Link>{" "}
+            show the pattern. If you need more ship dynamics, use our{" "}
             <Link
               href="/relationship-headcanon-generator/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
@@ -544,7 +564,14 @@ export default function HowToWriteHeadcanonsPage() {
 
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base">
             Focus on one small, clear idea. This keeps your writing sharp and
-            engaging.
+            engaging. Do not fight the source text; know{" "}
+            <Link
+              href="/blog/headcanon-vs-canon/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              where headcanon ends and canon begins
+            </Link>
+            .
           </p>
         </section>
 

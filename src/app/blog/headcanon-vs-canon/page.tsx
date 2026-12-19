@@ -211,7 +211,14 @@ export default function HeadcanonVsCanonPage() {
             What Is a Headcanon?
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            A headcanon is a personal interpretation of a fictional character, relationship, or story world that has not been officially confirmed by the original creator. Fans use headcanons to fill in the gaps canon leaves open — exploring habits, backstories, fears, and relationship moments the source material never showed.
+            A headcanon is a personal interpretation of a fictional character, relationship, or story world that has not been officially confirmed by the original creator. Start with{" "}
+            <Link
+              href="/blog/what-is-a-headcanon/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              what a headcanon means
+            </Link>{" "}
+            before comparing it with canon. Fans use headcanons to fill in the gaps canon leaves open — exploring habits, backstories, fears, and relationship moments the source material never showed.
           </p>
         </section>
 
@@ -279,12 +286,7 @@ export default function HeadcanonVsCanonPage() {
           In headcanon in fanfiction, writers treat their personal 
           interpretations as emotional truth. A character's backstory, 
           their fears, their habits — none of it needs a citation 
-          from the original work. If you want to explore that space 
-          for your own characters or ships, try the{" "}
-          <a href="/relationship-headcanon-generator/">
-            relationship headcanon generator
-          </a>
-          {" "}to get started instantly.
+          from the original work.
           </p>
 
           {/* Comparison Card Deck */}
@@ -409,7 +411,14 @@ export default function HeadcanonVsCanonPage() {
             Fans move between all three constantly. A reader notices something canon left unexplained: why does this character always avoid crowded rooms? They form a headcanon to explain it. That headcanon becomes a backstory beat in the fanfiction they write. The fanfiction gets shared on AO3 or Wattpad. Other fans read it, adopt the headcanon as their own, and the cycle continues.
           </p>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            Canon creates the world. Headcanons fill in the gaps. Fanfiction brings them to life.
+            Canon creates the world. Headcanons fill in the gaps. Fanfiction brings them to life. Once the line is clear, learn{" "}
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              how to write headcanons step by step
+            </Link>
+            .
           </p>
         </section>
 
@@ -419,7 +428,14 @@ export default function HeadcanonVsCanonPage() {
             What About Ship Headcanons?
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            A ship headcanon applies the same logic to relationships. It is a personal interpretation of how two characters interact, feel about each other, or behave when together. Canon might show them as rivals. A fan&apos;s headcanon might be that they secretly respect each other deeply. If you want to explore ship dynamics, try the{" "}
+            A ship headcanon applies the same logic to relationships. It is a personal interpretation of how two characters interact, feel about each other, or behave when together. Canon might show them as rivals. A fan&apos;s headcanon might be that they secretly respect each other deeply. Ship headcanons stay believable when{" "}
+            <Link
+              href="/blog/relationship-headcanons/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              relationship dynamics feel earned
+            </Link>
+            , not forced. If you want to explore ship dynamics, try the{" "}
             <Link
               href="/relationship-headcanon-generator/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
@@ -436,14 +452,14 @@ export default function HeadcanonVsCanonPage() {
             Can You Have Headcanons About Original Characters?
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            Yes. Original characters (OCs) are not bound by canon at all, which means every choice you make about them is technically headcanon until you write it down. Many OC creators use headcanon generators to build up their character&apos;s personality before writing them into a story. Try the{" "}
+            Yes. Original characters (OCs) are not bound by canon at all, which means every choice you make about them is technically headcanon until you write it down. Many OC creators use headcanon generators to build up their character&apos;s personality before writing them into a story. OC creators can generate{" "}
             <Link
-              href="/character-headcanon-generator/"
+              href="/oc-headcanon-generator/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              character headcanon generator
-            </Link>{" "}
-            to get started.
+              headcanons for original characters
+            </Link>
+            .
           </p>
         </section>
 

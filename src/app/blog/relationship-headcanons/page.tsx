@@ -210,7 +210,14 @@ export default function RelationshipHeadcanonsPage() {
             Relationship Headcanon Examples
           </h2>
           <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed">
-            Here are three examples across different relationship types.
+            Here are three examples across different relationship types. More starting points live in these{" "}
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              general headcanon ideas
+            </Link>
+            .
           </p>
 
           <div className="space-y-4 my-8">
@@ -250,6 +257,16 @@ export default function RelationshipHeadcanonsPage() {
           <h2 className="section__h2 mb-4">
             How to Write Relationship Headcanons
           </h2>
+          <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed">
+            The same rules apply here as in{" "}
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              writing any strong headcanon
+            </Link>
+            : specific, consistent, earned.
+          </p>
 
           <div className="border-l-2 border-indigo-100/70 ml-5 my-8">
             {/* Step 1 */}
@@ -277,7 +294,14 @@ export default function RelationshipHeadcanonsPage() {
                   Pick one canon dynamic and extend it
                 </h3>
                 <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Find something the source material already established between these two characters. Extend it one step further without contradicting it.
+                  Find something the source material already established between these two characters. Pick one canon dynamic and extend it without breaking{" "}
+                  <Link
+                    href="/blog/headcanon-vs-canon/"
+                    className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+                  >
+                    what canon already shows
+                  </Link>
+                  .
                 </p>
               </div>
             </div>
@@ -314,14 +338,7 @@ export default function RelationshipHeadcanonsPage() {
           </div>
 
           <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed mt-6">
-            If you need a starting point, the{" "}
-            <Link
-              href="/relationship-headcanon-generator/"
-              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
-            >
-              relationship headcanon generator
-            </Link>{" "}
-            produces instant ideas for any pairing.
+            Test any pairing in one concrete scene before building a full arc around it.
           </p>
         </section>
 
@@ -334,7 +351,14 @@ export default function RelationshipHeadcanonsPage() {
           </p>
 
           <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed">
-            Friendship headcanons carry history and trust instead. The signals are quieter. These relationship headcanons tend to focus on loyalty, the private language of people who have been through something together, and the small ways someone shows they care without saying it. For platonic-focused results, the{" "}
+            Friendship headcanons carry history and trust instead. The signals are quieter. These relationship headcanons tend to focus on loyalty, the private language of people who have been through something together, and the small ways someone shows they care without saying it. For brother-sister bonds, use{" "}
+            <Link
+              href="/sibling-headcanon-generator/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              sibling headcanon prompts
+            </Link>{" "}
+            instead of romance prompts. For platonic-focused results, the{" "}
             <Link
               href="/friendship-headcanon-generator/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"

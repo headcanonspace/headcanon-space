@@ -138,7 +138,11 @@ export default function HeadcanonIdeasPage() {
           </div>
           
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base mb-8">
-            These focus on what a character does - habits, routines, and small patterns of behavior.
+            These focus on what a character does - habits, routines, and small patterns of behavior. Character ideas work best with{" "}
+            <Link href="/blog/what-is-a-headcanon/" className="text-[var(--color-primary)] font-semibold underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all">
+              one clear personality trait
+            </Link>{" "}
+            at the centre.
           </p>
           
           <div className="space-y-6">
@@ -227,7 +231,11 @@ export default function HeadcanonIdeasPage() {
           </div>
           
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base mb-8">
-            These work for ships, friendships, rivalries, or family dynamics.
+            These work for ships, friendships, rivalries, or family dynamics. For pairings, start from{" "}
+            <Link href="/blog/relationship-headcanons/" className="text-[var(--color-primary)] font-semibold underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all">
+              relationship headcanons that feel true
+            </Link>
+            , then change one detail.
           </p>
           
           <div className="space-y-6">
@@ -426,7 +434,11 @@ export default function HeadcanonIdeasPage() {
               
               <div className="space-y-5 relative border-l-2 border-[var(--color-primary)] pl-6 py-2">
                 <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base">
-                  Pick one and write a single scene around it. Do not try to explain the headcanon - show it happening. One moment, one behavior, one specific detail in action.
+                  Pick one and write a single scene around it. Do not try to explain the headcanon - show it happening. One moment, one behavior, one specific detail in action. An idea becomes a headcanon when you{" "}
+                  <Link href="/blog/how-to-write-headcanons/" className="text-[var(--color-primary)] font-semibold underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all">
+                    turn it into a specific scene
+                  </Link>
+                  .
                 </p>
                 <p className="text-[var(--color-text-muted)] leading-relaxed text-sm sm:text-base">
                   For ideas tailored to a specific character name, the <Link href="/character-headcanon-generator/" className="text-[var(--color-primary)] font-bold hover:underline">character headcanon generator</Link> weaves your character's name into every result - so the output feels personal to your character, not generic.

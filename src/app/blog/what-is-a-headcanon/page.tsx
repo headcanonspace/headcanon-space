@@ -302,7 +302,14 @@ export default function WhatIsAHeadcanonPage() {
           </div>
 
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            Think of headcanon as the bridge between canon facts and fan-created
+            The key split is{" "}
+            <Link
+              href="/blog/headcanon-vs-canon/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              headcanon versus canon
+            </Link>
+            : one is fan reading, one is source fact. Think of headcanon as the bridge between canon facts and fan-created
             stories. You can keep a headcanon as a short concept, or turn it
             into a chapter, roleplay scene, or full fic arc.
           </p>
@@ -314,7 +321,14 @@ export default function WhatIsAHeadcanonPage() {
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed mb-6">
             Here are simple, practical examples that show what a headcanon can
-            look like in different contexts:
+            look like in different contexts. Need a starting point? Steal a spark from these{" "}
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              headcanon ideas and examples
+            </Link>
+            :
           </p>
           
           <div className="space-y-4 my-8">
@@ -383,7 +397,14 @@ export default function WhatIsAHeadcanonPage() {
           <p className="text-[var(--color-text-muted)] leading-relaxed mb-8">
             A strong headcanon is specific, emotionally clear, and easy to use
             in scenes. You do not need perfect wording. You need a useful
-            concept that creates story movement.
+            concept that creates story movement. Strong examples follow a method, so use this{" "}
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              step-by-step headcanon writing guide
+            </Link>
+            .
           </p>
           
           {/* Custom Standalone Process Timeline Board */}
@@ -511,21 +532,21 @@ export default function WhatIsAHeadcanonPage() {
                 </Link>{" "}
                 for plot-ready setups.
               </p>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed my-0">
-                Need something quick? Use the{" "}
-                <Link 
-                  href="/random-headcanon-generator/" 
-                  className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
-                >
-                  random headcanon generator
-                </Link>{" "}
-                to get instant prompts when you are stuck.
-              </p>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed my-0">
-                For platonic character dynamics specifically, the <Link href="/friendship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">friendship headcanon generator</Link> generates loyalty moments and shared history between any two characters.
-              </p>
             </div>
           </div>
+
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Need something quick? Use the{" "}
+            <Link 
+              href="/random-headcanon-generator/" 
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              random headcanon generator
+            </Link>{" "}
+            to get instant prompts when you are stuck. For platonic character dynamics specifically, the{" "}
+            <Link href="/friendship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">friendship headcanon generator</Link>{" "}
+            generates loyalty moments and shared history between any two characters.
+          </p>
         </section>
 
         <section className="space-y-4 mb-10">
