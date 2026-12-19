@@ -414,6 +414,33 @@ export default function ScenarioHeadcanonGeneratorPage() {
         </div>
       </section>
 
+      {/* -- Try next + Learn more ---------------------- */}
+      <section className="section">
+        <div className="mx-auto max-w-[760px] px-6">
+          <div className="grid sm:grid-cols-2 gap-6">
+            <div>
+              <h2 className="section__label mb-3">Try next</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/random-headcanon-generator/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">random prompt instead</span>
+                </Link>
+              </div>
+            </div>
+            <div>
+              <h2 className="section__label mb-3">Learn more</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/blog/headcanon-ideas/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">scenario ideas to borrow</span>
+                </Link>
+                <Link href="/blog/how-to-write-headcanons/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">writing headcanons from a prompt</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* -- FAQ ------------------------------------------- */}
       <section className="section">
         <div className="mx-auto max-w-[760px] px-6">
@@ -449,15 +476,6 @@ export default function ScenarioHeadcanonGeneratorPage() {
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors mb-1">Relationship Generator</h3>
               <p className="text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">Ship dynamics & couple moments</p>
-            </Link>
-            <Link href="/scenario-headcanon-generator/" className="group flex flex-col p-6 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1.5">
-              <div className="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-110">
-                <svg className="w-5 h-5 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                </svg>
-              </div>
-              <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors mb-1">Scenario Generator</h3>
-              <p className="text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">Story settings & situations</p>
             </Link>
             <Link href="/random-headcanon-generator/" className="group flex flex-col p-6 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1.5">
               <div className="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-110">

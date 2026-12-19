@@ -270,6 +270,33 @@ export default function RandomHeadcanonGeneratorPage() {
         </div>
       </section>
 
+      {/* -- Try next + Learn more ---------------------- */}
+      <section className="section">
+        <div className="mx-auto max-w-[760px] px-6">
+          <div className="grid sm:grid-cols-2 gap-6">
+            <div>
+              <h2 className="section__label mb-3">Try next</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/scenario-headcanon-generator/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">scenario prompts instead</span>
+                </Link>
+              </div>
+            </div>
+            <div>
+              <h2 className="section__label mb-3">Learn more</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/blog/headcanon-ideas/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">browse ideas by theme</span>
+                </Link>
+                <Link href="/blog/headcanon-vs-canon/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">headcanon or canon?</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* -- SECTION 4 — FAQ ------------------------------------------- */}
       <section className="section">
         <div className="mx-auto max-w-[760px] px-6">
@@ -316,15 +343,6 @@ export default function RandomHeadcanonGeneratorPage() {
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors mb-1">Scenario Generator</h3>
               <p className="text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">Story settings & situations</p>
-            </Link>
-            <Link href="/random-headcanon-generator/" className="group flex flex-col p-6 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1.5">
-              <div className="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-110">
-                <svg className="w-5 h-5 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-                </svg>
-              </div>
-              <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors mb-1">Random Generator</h3>
-              <p className="text-sm sm:text-base text-[var(--color-text-muted)] leading-relaxed">Instant random ideas</p>
             </Link>
           </div>
         </div>

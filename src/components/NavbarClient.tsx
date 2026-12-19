@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { href: "/relationship-headcanon-generator/", label: "Relationship Generator" },
   { href: "/scenario-headcanon-generator/", label: "Scenario Generator" },
   { href: "/random-headcanon-generator/", label: "Random Generator" },
+  { href: "/blog/", label: "Blog Guides" },
 ];
 
 export default function NavbarClient({ children }: { children: ReactNode }) {

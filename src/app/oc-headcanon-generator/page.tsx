@@ -201,6 +201,30 @@ export default function OCHeadcanonGeneratorPage() {
         </div>
       </section>
 
+      {/* -- Try next + Learn more ---------------------- */}
+      <section className="section">
+        <div className="mx-auto max-w-[760px] px-6">
+          <div className="grid sm:grid-cols-2 gap-6">
+            <div>
+              <h2 className="section__label mb-3">Try next</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/character-headcanon-generator/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">canon characters instead</span>
+                </Link>
+              </div>
+            </div>
+            <div>
+              <h2 className="section__label mb-3">Learn more</h2>
+              <div className="flex flex-col gap-3">
+                <Link href="/blog/how-to-write-headcanons/" className="group flex flex-col p-4 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md">
+                  <span className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">writing OC headcanons well</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* -- Section 5 - FAQ --------------------------- */}
       <section className="section">
         <div className="mx-auto max-w-[760px] px-6">

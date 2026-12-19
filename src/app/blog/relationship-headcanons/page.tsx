@@ -85,7 +85,13 @@ export default function RelationshipHeadcanonsPage() {
               Relationship Headcanons: A Guide for Writers and Roleplayers
             </h1>
 
-            <p className="text-sm font-semibold text-[var(--color-text-muted)]">By Headcanon Space Team · June 1, 2026</p>
+            <p className="text-sm font-semibold text-[var(--color-text-muted)]">
+              By{" "}
+              <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
+                HeadcanonSpace Team
+              </Link>{" "}
+              · June 1, 2026
+            </p>
 
             <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed max-w-xl">
               Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.
@@ -350,6 +356,30 @@ export default function RelationshipHeadcanonsPage() {
           <FaqAccordion items={faqs} />
         </section>
 
+        {/* Related guides */}
+        <section className="mt-12 pt-8 border-t border-[var(--color-border)]">
+          <h2 className="section__h2 mb-6">Related guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">writing tips that apply here too</p>
+            </Link>
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">general headcanon ideas</p>
+            </Link>
+            <Link
+              href="/friendship-headcanon-generator/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">platonic pairings instead</p>
+            </Link>
+          </div>
+        </section>
       </article>
     </>
   );

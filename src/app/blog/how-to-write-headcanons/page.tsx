@@ -152,7 +152,12 @@ export default function HowToWriteHeadcanonsPage() {
                 HT
               </div>
               <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                <span className="font-bold text-[var(--color-text)]">By Headcanon Space Team</span>
+                <span className="font-bold text-[var(--color-text)]">
+                  By{" "}
+                  <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
+                    HeadcanonSpace Team
+                  </Link>
+                </span>
                 <span className="text-slate-300">•</span>
                 <span>Published: May 25, 2026</span>
               </div>
@@ -626,7 +631,7 @@ export default function HowToWriteHeadcanonsPage() {
                 <svg className="w-3.5 h-3.5 text-indigo-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                 </svg>
-                Character Gen
+                Character headcanon generator
               </Link>
               <Link
                 href="/relationship-headcanon-generator/"
@@ -640,6 +645,30 @@ export default function HowToWriteHeadcanonsPage() {
             </div>
           </div>
         </div>
+        {/* Related guides */}
+        <section className="mt-12 pt-8 border-t border-[var(--color-border)]">
+          <h2 className="section__h2 mb-6">Related guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">more ideas when you are stuck</p>
+            </Link>
+            <Link
+              href="/blog/relationship-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">relationship headcanon examples</p>
+            </Link>
+            <Link
+              href="/blog/what-is-a-headcanon/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">new to the term headcanon?</p>
+            </Link>
+          </div>
+        </section>
       </article>
     </>
   );

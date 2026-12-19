@@ -79,7 +79,12 @@ export default function HeadcanonIdeasPage() {
                 HT
               </div>
               <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                <span className="font-bold text-[var(--color-text)]">By Headcanon Space Team</span>
+                <span className="font-bold text-[var(--color-text)]">
+                  By{" "}
+                  <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
+                    HeadcanonSpace Team
+                  </Link>
+                </span>
                 <span className="text-slate-300">·</span>
                 <span>May 29, 2026</span>
               </div>
@@ -454,6 +459,30 @@ export default function HeadcanonIdeasPage() {
                 OC Headcanon Generator (for original characters) →
               </Link>
             </div>
+          </div>
+        </section>
+        {/* Related guides */}
+        <section className="mt-12 pt-8 border-t border-[var(--color-border)]">
+          <h2 className="section__h2 mb-6">Related guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">turn an idea into a full headcanon</p>
+            </Link>
+            <Link
+              href="/blog/relationship-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">general relationship ideas</p>
+            </Link>
+            <Link
+              href="/scenario-headcanon-generator/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">scenario prompts</p>
+            </Link>
           </div>
         </section>
       </article>

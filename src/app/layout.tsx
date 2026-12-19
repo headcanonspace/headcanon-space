@@ -98,10 +98,16 @@ export default function RootLayout({
                     <Link href="/character-headcanon-generator/" className="text-sm hover:text-white transition-colors">Character Generator</Link>
                   </li>
                   <li>
+                    <Link href="/oc-headcanon-generator/" className="text-sm hover:text-white transition-colors">OC Generator</Link>
+                  </li>
+                  <li>
                     <Link href="/relationship-headcanon-generator/" className="text-sm hover:text-white transition-colors">Relationship Generator</Link>
                   </li>
                   <li>
                     <Link href="/friendship-headcanon-generator/" className="text-sm hover:text-white transition-colors">Friendship Generator</Link>
+                  </li>
+                  <li>
+                    <Link href="/sibling-headcanon-generator/" className="text-sm hover:text-white transition-colors">Sibling Generator</Link>
                   </li>
                   <li>
                     <Link href="/scenario-headcanon-generator/" className="text-sm hover:text-white transition-colors">Scenario Generator</Link>
@@ -142,12 +148,6 @@ export default function RootLayout({
             {/* Bottom Copyright */}
             <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px]" style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }}>
               <p>© {new Date().getFullYear()} Headcanon Generator. All rights reserved.</p>
-              <div className="flex gap-5">
-                <Link href="/privacy-policy/" className="hover:text-white/80 transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>Privacy</Link>
-                <Link href="/terms-of-service/" className="hover:text-white/80 transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>Terms</Link>
-                <Link href="/contact/" className="hover:text-white/80 transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>Contact</Link>
-                <Link href="/feedback/" className="hover:text-white/80 transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>Feedback</Link>
-              </div>
             </div>
           </div>
         </footer>

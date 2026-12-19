@@ -133,7 +133,13 @@ export default function WhatIsAHeadcanonPage() {
               What Is a Headcanon?
             </h1>
 
-            <p className="blog-meta">By Headcanon Space Team · April 2026</p>
+            <p className="blog-meta">
+              By{" "}
+              <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
+                HeadcanonSpace Team
+              </Link>{" "}
+              · April 2026
+            </p>
 
             <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed max-w-xl">
               A clear guide to headcanon meaning, examples, and practical writing tips for fanfiction, roleplay, and fandom storytelling.
@@ -595,6 +601,30 @@ export default function WhatIsAHeadcanonPage() {
           </p>
 
           <FaqAccordion items={faqs} />
+        </section>
+        {/* Related guides */}
+        <section className="mt-12 pt-8 border-t border-[var(--color-border)]">
+          <h2 className="section__h2 mb-6">Related guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <Link
+              href="/blog/headcanon-vs-canon/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">how headcanon differs from canon</p>
+            </Link>
+            <Link
+              href="/blog/how-to-write-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">writing stronger headcanons</p>
+            </Link>
+            <Link
+              href="/character-headcanon-generator/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">build one for a character</p>
+            </Link>
+          </div>
         </section>
       </article>
     </>
