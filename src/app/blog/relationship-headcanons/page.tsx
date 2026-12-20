@@ -17,11 +17,11 @@ const jsonLd = {
   headline: "Relationship Headcanons: A Guide for Writers and Roleplayers",
   author: {
     "@type": "Organization",
-    name: "Headcanon Space Team",
+    name: "HeadcanonSpace Team",
   },
   publisher: {
     "@type": "Organization",
-    name: "Headcanon Space",
+    name: "HeadcanonSpace",
     url: "https://headcanonspace.com",
   },
   datePublished: "2026-06-01",

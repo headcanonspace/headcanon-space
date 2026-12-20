@@ -5,10 +5,10 @@ import HomeHeadcanonTool from "@/components/HomeHeadcanonTool";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: "Character Headcanon Generator — Free AI Tool for Any Fandom",
+  title: "Character Headcanon Generator - Free Tool for Any Fandom",
   description: "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom. Generate instantly.",
   openGraph: {
-    title: "Character Headcanon Generator — Free AI Tool for Any Fandom",
+    title: "Character Headcanon Generator - Free Tool for Any Fandom",
     description: "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom. Generate instantly.",
   },
   alternates: {
@@ -36,7 +36,7 @@ export default function HomePage() {
               },
               {
                 "@type": "WebApplication",
-                "name": "Headcanon Space",
+                "name": "HeadcanonSpace",
                 "url": "https://headcanonspace.com",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Web",
@@ -46,7 +46,7 @@ export default function HomePage() {
                 "@type": "WebPage",
                 "@id": "https://headcanonspace.com/#webpage",
                 "url": "https://headcanonspace.com",
-                "name": "Character Headcanon Generator — Free AI Tool for Any Fandom",
+                "name": "Character Headcanon Generator - Free Tool for Any Fandom",
                 "description": "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom."
               },
               {
@@ -66,6 +66,14 @@ export default function HomePage() {
                     "acceptedAnswer": {
                       "@type": "Answer",
                       "text": "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a specific vibe or 'tone' (like Angst or Fluff). The engine instantly synthesizes fully unique narrative prompts for you to use."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is this an AI headcanon generator?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. HeadcanonSpace uses curated templates instead of open-ended AI. You get instant headcanons without writing a chatbot prompt, and results stay focused on your character, tone, and fandom."
                     }
                   },
                   {
@@ -96,16 +104,8 @@ export default function HomePage() {
               },
               {
                 "@type": "WebSite",
-                "name": "Headcanon Space",
-                "url": "https://headcanonspace.com",
-                "potentialAction": {
-                  "@type": "SearchAction",
-                  "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://headcanonspace.com/?q={search_term_string}"
-                  },
-                  "query-input": "required name=search_term_string"
-                }
+                "name": "HeadcanonSpace",
+                "url": "https://headcanonspace.com"
               }
             ]
           })
@@ -243,7 +243,7 @@ export default function HomePage() {
             <p className="section__label">Features</p>
             <h2 className="section__h2">What This Tool Does</h2>
             <p className="section__lead mt-4">
-              Eight things that make this tool different from a generic AI chatbot.
+              Eight things that make this tool different from a generic chatbot.
             </p>
           </div>
 
@@ -425,34 +425,26 @@ export default function HomePage() {
       </section>
 
 
-      {/* -- SECTION 8 - AI Headcanon Generator vs Generic Chatbot -- */}
+      {/* -- SECTION 8 - Looking for an AI Headcanon Generator? -- */}
       <section className="section section--alt">
         <div className="mx-auto max-w-[760px] px-6">
           <p className="section__label">Comparison</p>
-          <h2 className="section__h2">AI Headcanon Generator vs Generic Chatbot</h2>
+          <h2 className="section__h2">Looking for an AI Headcanon Generator?</h2>
 
           <div className="space-y-4 mt-6" style={{ fontSize: "16px", color: "var(--color-ink-3)", lineHeight: 1.8 }}>
             <p>
-              Ask a generic AI chatbot for a headcanon and you get something that could fit any character in any fandom.
-              This ai headcanon generator uses curated fandom-specific templates.
+              Many writers search for an AI headcanon generator.
+              HeadcanonSpace uses curated templates instead of open-ended AI, so results stay fast, focused, and consistent with your character.
             </p>
             <p>
-              This approach means results are specific, usable, and ready to write from without editing.
-              Chatbots need a detailed prompt before they give you something useful.
-            </p>
-            <p>
-              You need to know what to ask.
-              This headcanons generator works with just a name.
-              It handles the creative direction so you can focus on the writing.
+              Ask a generic chatbot for a headcanon and you often get an idea that could fit any character in any fandom.
+              This generator uses fandom-specific templates and works with just a name, tone, and setting.
+              No detailed prompt is needed.
             </p>
             <p>
               There is also a privacy difference.
-              AI chatbots store your conversations.
               This tool runs entirely in your browser.
-            </p>
-            <p>
-              Nothing is sent anywhere, and we save nothing to a server.
-              What you type stays with you.
+              What you type is not sent to a server.
             </p>
           </div>
         </div>
@@ -470,12 +462,12 @@ export default function HomePage() {
                 Each tool is built for a different type of headcanon.
               </p>
               <p>
-                There are four generators on this site.
-                Each one focuses on a specific type of headcanon, such as character depth, relationship dynamics, scenario building, or random ideas.
+                There are seven generators on this site.
+                Each one focuses on a specific type of headcanon, such as character depth, relationship dynamics, scenario building, random ideas, friendship dynamics, original characters, or sibling dynamics.
               </p>
               <p>
                 This headcanon generator serves as the main tool.
-                The four options below go deeper.
+                The seven options below go deeper.
               </p>
             </div>
           </div>

@@ -4,6 +4,9 @@ RewriteEngine On
 Redirect 301 /headcanon-generator /
 Redirect 301 /headcanon-generator/ /
 
+# Redirect legacy what-is page to blog guide
+RedirectMatch 301 ^/what-is-a-headcanon/?$ https://headcanonspace.com/blog/what-is-a-headcanon/
+
 # Handle SPA-style routing for trailing slash structure
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

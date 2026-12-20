@@ -3,104 +3,116 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://headcanonspace.com/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/character-headcanon-generator/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/relationship-headcanon-generator/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/scenario-headcanon-generator/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/random-headcanon-generator/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/friendship-headcanon-generator/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://headcanonspace.com/about/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://headcanonspace.com/oc-headcanon-generator/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://headcanonspace.com/contact/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://headcanonspace.com/privacy-policy/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://headcanonspace.com/terms-of-service/</loc>
-    <lastmod>2026-04-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://headcanonspace.com/sibling-headcanon-generator/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-05-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/what-is-a-headcanon/</loc>
-    <lastmod>2026-04-23</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/how-to-write-headcanons/</loc>
-    <priority>0.7</priority>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/headcanon-vs-canon/</loc>
-    <priority>0.7</priority>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://headcanonspace.com/oc-headcanon-generator/</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/headcanon-ideas/</loc>
-    <priority>0.7</priority>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://headcanonspace.com/blog/relationship-headcanons/</loc>
-    <priority>0.7</priority>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://headcanonspace.com/sibling-headcanon-generator/</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
+    <loc>https://headcanonspace.com/about/</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://headcanonspace.com/contact/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://headcanonspace.com/feedback/</loc>
+    <lastmod>2026-05-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://headcanonspace.com/privacy-policy/</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://headcanonspace.com/terms-of-service/</loc>
+    <lastmod>2026-05-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>

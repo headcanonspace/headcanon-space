@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import FeedbackForm from "@/components/FeedbackForm";
 
 export const metadata: Metadata = {
-  title: "Feedback | Headcanon Generator",
-  description: "Help us improve Headcanon Space! Send us your ideas, feature requests, or report bugs directly to our development team.",
+  title: "Feedback | HeadcanonSpace",
+  description: "Send bug reports, feature ideas, and general feedback to the HeadcanonSpace Team.",
   alternates: {
     canonical: "https://headcanonspace.com/feedback/",
   },
@@ -18,7 +19,11 @@ export default function FeedbackPage() {
           Share Your Feedback
         </h1>
         <p className="section__lead mx-auto text-center" style={{ color: "var(--color-ink-3)", fontSize: "16px" }}>
-          We love hearing from our community! Tell us what features you want, what you love, or report any bugs you find.
+          Send a bug report, a feature idea, or general feedback. Your message is sent by email to{" "}
+          <a href="mailto:hello@headcanonspace.com" className="underline hover:opacity-80">
+            hello@headcanonspace.com
+          </a>
+          . You can also email us directly at the same address.
         </p>
       </div>
 
@@ -31,60 +36,65 @@ export default function FeedbackPage() {
       <div className="prose-page mt-12 space-y-8" style={{ color: "var(--color-ink-2)" }}>
         <section className="space-y-4">
           <h2 className="text-[22px] font-semibold tracking-[-0.5px]" style={{ color: "var(--color-text)" }}>
-            Why Your Feedback Shapes the Future of Headcanon Space
+            How Feedback Works
           </h2>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            Every generator on this website was built to solve a real creative hurdle. Whether it is character development, relationship pacing, or sudden scenario generation, our goal is to provide authors and roleplayers with tools that feel specific, organic, and inspiring. Because we built Headcanon Space for the community, your insights are the primary drivers of our updates.
+            When you submit this form, your feedback is sent by email to hello@headcanonspace.com. We read bug reports, feature requests, and general suggestions and use them to decide what to fix or build next.
           </p>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            When you submit feedback, it does not just sit in an inbox. It goes directly to our development queue. We review every feature request, bug report, and general suggestion to determine how we can refine our generation algorithms, expand our database of tropes, and make the interface smoother on every screen size.
+            We do not promise a reply or a reply time. If you want a reply, add your email address in the form. Please do not send passwords or sensitive personal information.
           </p>
         </section>
 
         <section className="space-y-4">
           <h2 className="text-[22px] font-semibold tracking-[-0.5px]" style={{ color: "var(--color-text)" }}>
-            What Makes a Great Bug Report?
+            What Makes a Good Bug Report?
           </h2>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            If you have run into a glitch, an error, or a styling quirk, we want to squash it immediately. To help us track down and fix the issue quickly, here are a few specific details that are helpful to include in your message:
+            Clear details help us find and fix the problem faster. If you can, include:
           </p>
           <ul className="list-disc list-inside space-y-2 text-[15px] pl-2" style={{ color: "var(--color-ink-3)" }}>
-            <li><strong style={{ color: "var(--color-text)" }}>Where it happened:</strong> Mention which specific tool you were using (e.g., the Relationship Generator or the Random Generator) and what filters or inputs were active at the time.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>What went wrong:</strong> Describe the unexpected behavior clearly. For example, did the sentence generator output incomplete phrases, did the styling break on a specific phone resolution, or did buttons stop responding?</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Device & browser information:</strong> Let us know if you were on a phone, tablet, or desktop, and what browser you were using (Safari, Chrome, Firefox, etc.).</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Steps to reproduce:</strong> If the bug happens consistently after clicking certain configurations, outlining those quick steps allows us to reproduce it in our local test suite within minutes.</li>
-          </ul>
-          <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            By providing clear details, you help us identify the root cause instantly, ensuring a cleaner experience for thousands of other creators who use this platform daily.
-          </p>
-        </section>
-
-        <section className="space-y-4">
-          <h2 className="text-[22px] font-semibold tracking-[-0.5px]" style={{ color: "var(--color-text)" }}>
-            Suggesting New Generators & Fandom Tropes
-          </h2>
-          <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            Are you looking for a highly specific type of generator? Our current line-up includes dedicated tools for Character traits, Relationship bonds, Scenarios, and Random prompts, but we are always eager to expand.
-          </p>
-          <ul className="list-disc list-inside space-y-2 text-[15px] pl-2" style={{ color: "var(--color-ink-3)" }}>
-            <li><strong style={{ color: "var(--color-text)" }}>Fandom-Specific Needs:</strong> If you belong to a particular fandom that has deep, unique tropes (e.g., sci-fi anomalies, modern high-school alternate universes, or historic fantasy settings), tell us! We can build dedicated vocabulary templates to capture those specific moods.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Algorithmic Tropes:</strong> If you feel the sentence structures are missing key creative styles (such as rivals-to-lovers tension, slow-burn emotional details, or comedic banter), drop a suggestion. Our team constantly updates our database files to add rich vocabulary.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Workflow Tools:</strong> Do you want exportable formats, dark mode overrides, or quick character card saves? Share your tool integration requests so we can design premium utilities that speed up your writing workflow.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Where it happened:</strong> Mention which generator or page you were using and what options or inputs were selected.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>What went wrong:</strong> Describe what you saw, such as broken text, a layout issue on your screen, or a button that did not respond.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Device and browser:</strong> Let us know whether you were on a phone, tablet, or desktop, and which browser you used.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Steps to repeat it:</strong> List the quick steps that trigger the issue so we can reproduce and fix it.</li>
           </ul>
         </section>
 
         <section className="space-y-4">
           <h2 className="text-[22px] font-semibold tracking-[-0.5px]" style={{ color: "var(--color-text)" }}>
-            Our Roadmap & Review Process: What to Expect
+            Suggesting New Generators and Tropes
           </h2>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            Because Headcanon Space is maintained by a small, dedicated team of creators, we process submissions on a rolling weekly schedule.
+            HeadcanonSpace has seven generators: Character, Relationship, Scenario, Random, Friendship, OC, and Sibling. Our generators use curated templates. If a generator, trope, or template style is missing, tell us what you were trying to write.
           </p>
+          <ul className="list-disc list-inside space-y-2 text-[15px] pl-2" style={{ color: "var(--color-ink-3)" }}>
+            <li><strong style={{ color: "var(--color-text)" }}>Fandom needs:</strong> Tell us which settings, genres, or character dynamics you write most often.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Trope ideas:</strong> Share specific tropes, relationship dynamics, or prompt styles you would like added to the templates.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Workflow ideas:</strong> Suggest practical improvements that make generating, copying, or saving prompts easier.</li>
+          </ul>
+        </section>
+
+        <section className="space-y-4">
+          <h2 className="text-[22px] font-semibold tracking-[-0.5px]" style={{ color: "var(--color-text)" }}>
+            What Happens to Your Feedback?
+          </h2>
           <ol className="list-decimal list-inside space-y-2 text-[15px] pl-2" style={{ color: "var(--color-ink-3)" }}>
-            <li><strong style={{ color: "var(--color-text)" }}>Logging & Review:</strong> All submitted form responses are categorized automatically by our dashboard. Bug reports are prioritized immediately to keep the platform fully stable, while feature suggestions are reviewed during weekly creative planning sessions.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Community Feasibility:</strong> We evaluate new generator ideas based on community demand, creative value, and layout simplicity. We love keeping our tools completely free, clean, and blazingly fast, so we choose feature additions that fit within this minimalist, high-performance aesthetic.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>Rollout & Updates:</strong> When a new trope set or generator goes live, we push updates directly to our main system. We regularly share update logs so the community knows which community ideas have been brought to life.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Review:</strong> Feedback arrives by email. Bug reports checked first. Feature suggestions kept for future updates.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>How long we keep it:</strong> Only while needed, then deleted.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>Updates:</strong> Fix or new generator published on website.</li>
           </ol>
+          <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
+            Our tools are open to all ages and do not require an account. Feedback should not include a child&apos;s personal details. If you are a parent or guardian and believe a child has sent us personal information, contact{" "}
+            <a href="mailto:hello@headcanonspace.com" className="underline hover:opacity-80">
+              hello@headcanonspace.com
+            </a>{" "}
+            and we will delete it. For privacy details, see our{" "}
+            <Link href="/privacy-policy/" className="underline hover:opacity-80">
+              Privacy Policy
+            </Link>
+            .
+          </p>
         </section>
       </div>
     </div>

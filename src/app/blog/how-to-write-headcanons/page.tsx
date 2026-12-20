@@ -29,11 +29,11 @@ export default function HowToWriteHeadcanonsPage() {
           "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
         author: {
           "@type": "Person",
-          name: "Headcanon Space Team",
+          name: "HeadcanonSpace Team",
         },
         publisher: {
           "@type": "Organization",
-          name: "Headcanon Space",
+          name: "HeadcanonSpace",
         },
         datePublished: "2026-05-25",
         mainEntityOfPage:

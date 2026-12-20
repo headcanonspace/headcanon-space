@@ -27,15 +27,15 @@ export default function WhatIsAHeadcanonPage() {
         headline: "What Is a Headcanon? Meaning, Examples, and How to Write One",
         description:
           "Learn what a headcanon is, see clear examples, and discover how to write better character and story headcanons for fanfiction and roleplay.",
-        datePublished: "2026-04-20",
+        datePublished: "2026-04-23",
         dateModified: "2026-05-18",
         author: {
           "@type": "Organization",
-          name: "Headcanon Space Team",
+          name: "HeadcanonSpace Team",
         },
         publisher: {
           "@type": "Organization",
-          name: "Headcanon Space",
+          name: "HeadcanonSpace",
         },
         mainEntityOfPage:
           "https://headcanonspace.com/blog/what-is-a-headcanon/",
@@ -138,7 +138,7 @@ export default function WhatIsAHeadcanonPage() {
               <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
                 HeadcanonSpace Team
               </Link>{" "}
-              · April 2026
+              · April 23, 2026
             </p>
 
             <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed max-w-xl">

@@ -23,7 +23,7 @@ const randomFaqs = [
   },
   {
     question: "Are the results truly random?",
-    answer: "Yes. Each click pulls from a large pool of curated headcanon templates and applies different tone and detail variations every time. No two sessions produce the same result."
+    answer: "Yes. Each click pulls from a large pool of curated headcanon templates and applies tone and detail variations for a fresh mix each click. Results can repeat over time because the templates come from a curated pool."
   },
   {
     question: "Can I use these for any fandom?",
@@ -78,7 +78,7 @@ export default function RandomHeadcanonGeneratorPage() {
                 "name": "Are the results truly random?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Each click pulls from a large pool of curated headcanon templates and applies different tone and detail variations every time. No two sessions produce the same result."
+                  "text": "Yes. Each click pulls from a large pool of curated headcanon templates and applies tone and detail variations for a fresh mix each click. Results can repeat over time because the templates come from a curated pool."
                 }
               },
               {

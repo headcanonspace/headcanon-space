@@ -6,5 +6,5 @@ export const metadata: Metadata = {
 };
 
 export default function LegacyWhatIsAHeadcanonPage() {
-  permanentRedirect("/blog/headcanon-vs-canon/");
+  permanentRedirect("/blog/what-is-a-headcanon/");
 }

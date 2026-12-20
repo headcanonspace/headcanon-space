@@ -19,7 +19,34 @@ export const metadata: Metadata = {
 const scenarioFaqs = [
   {
     question: "What is a scenario headcanon?",
-    answer: "A scenario headcanon is an idea about how characters would behave, react, or interact in a specific setting or environment (e.g., modern coffee shop AU, fantasy quest, or locked room situation)."
+    answer: "A scenario headcanon places characters in a specific setting or situation and explores how they would behave, react, or feel in that context. It is a 'what if' moment, grounded in who the characters are, set somewhere new."
+  },
+  {
+    question: "What settings can I use?",
+    answer: "Any setting. The tool works with realistic modern settings, fantasy worlds, sci-fi environments, historical periods, and alternate universes. The setting is your choice, and the tool creates the moment inside it."
+  },
+  {
+    question: "Can I use this for AU ideas?",
+    answer: "Yes. This is one of the most useful applications. Use it to find a specific scenario that becomes the seed of your alternate universe. The best AU ideas come from one concrete moment, not a general premise."
+  },
+  {
+    question: "How many scenarios can I generate?",
+    answer: "Unlimited. Each click produces a new result from the curated prompt pool. Generate as many times as you need."
+  },
+  {
+    question: "Can I combine this with the character headcanon generator?",
+    answer: (
+      <>
+        Yes. Generate a character headcanon first to establish who your character is, then use this tool to place them in a specific situation. The{" "}
+        <Link
+          href="/character-headcanon-generator/"
+          className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+        >
+          character headcanon generator
+        </Link>{" "}
+        and this tool work well as a pair.
+      </>
+    )
   },
   {
     question: "Can I input my own custom settings?",
@@ -31,11 +58,11 @@ const scenarioFaqs = [
   },
   {
     question: "Are the scenarios suitable for original universes?",
-    answer: "Yes. They are designed to work perfectly for canon fandom characters as well as your own original characters (OCs) in custom settings."
+    answer: "Yes. They work for canon fandom characters as well as your own original characters (OCs) in custom settings."
   },
   {
     question: "Can I save the scenarios I generate?",
-    answer: "Yes! Use the built-in Save feature to store your favorite scenarios in your browser's local storage so you never lose them."
+    answer: "Yes. Use the built-in Save feature to store your favorite scenarios in your browser's local storage on this device. Clearing browser data can remove saved scenarios."
   }
 ];
 
@@ -107,14 +134,6 @@ export default function ScenarioHeadcanonGeneratorPage() {
               },
               {
                 "@type": "Question",
-                "name": "What is a scenario headcanon?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A scenario headcanon is an idea about how characters would behave, react, or interact in a specific setting or environment (e.g., modern coffee shop AU, fantasy quest, or locked room situation)."
-                }
-              },
-              {
-                "@type": "Question",
                 "name": "Can I input my own custom settings?",
                 "acceptedAnswer": {
                   "@type": "Answer",
@@ -134,7 +153,7 @@ export default function ScenarioHeadcanonGeneratorPage() {
                 "name": "Are the scenarios suitable for original universes?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. They are designed to work perfectly for canon fandom characters as well as your own original characters (OCs) in custom settings."
+                  "text": "Yes. They work for canon fandom characters as well as your own original characters (OCs) in custom settings."
                 }
               },
               {
@@ -142,7 +161,7 @@ export default function ScenarioHeadcanonGeneratorPage() {
                 "name": "Can I save the scenarios I generate?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes! Use the built-in Save feature to store your favorite scenarios in your browser's local storage so you never lose them."
+                  "text": "Yes. Use the built-in Save feature to store your favorite scenarios in your browser's local storage on this device. Clearing browser data can remove saved scenarios."
                 }
               }
             ]
@@ -368,51 +387,6 @@ export default function ScenarioHeadcanonGeneratorPage() {
                 Use it to find a scenario type you have not tried, then build an alternate universe around it. The best AUs on Tumblr and Wattpad start from one specific moment, not a vague premise.
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      {/* -- Scenario Headcanon Generator — FAQ ----------- */}
-      <section className="section section--alt">
-        <div className="mx-auto max-w-[760px] px-6">
-          <div className="text-center mb-12">
-            <p className="section__label">Common questions</p>
-            <h2 className="section__h2">Scenario Headcanon Generator - FAQ</h2>
-          </div>
-
-          <div className="space-y-6">
-            <div style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)", borderRadius: "var(--radius-xl)", padding: "24px" }}>
-              <h3 className="text-lg font-medium mb-3" style={{ color: "var(--color-text)" }}>What is a scenario headcanon?</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-                A scenario headcanon places characters in a specific setting or situation and explores how they would behave, react, or feel in that context. It is a "what if" moment, grounded in who the characters are, set somewhere new.
-              </p>
-            </div>
-            <div style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)", borderRadius: "var(--radius-xl)", padding: "24px" }}>
-              <h3 className="text-lg font-medium mb-3" style={{ color: "var(--color-text)" }}>What settings can I use?</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-                Any setting. The tool works with realistic modern settings, fantasy worlds, sci-fi environments, historical periods, and alternate universes. The setting is your choice, and the tool creates the moment inside it.
-              </p>
-            </div>
-            <div style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)", borderRadius: "var(--radius-xl)", padding: "24px" }}>
-              <h3 className="text-lg font-medium mb-3" style={{ color: "var(--color-text)" }}>Can I use this for AU ideas?</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-                Yes. This is one of the most useful applications. Use it to find a specific scenario that becomes the seed of your alternate universe. The best AU ideas come from one concrete moment, not a general premise.
-              </p>
-            </div>
-            <div style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)", borderRadius: "var(--radius-xl)", padding: "24px" }}>
-              <h3 className="text-lg font-medium mb-3" style={{ color: "var(--color-text)" }}>How many scenarios can I generate?</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-                Unlimited. Each click produces a new result from the curated prompt pool. Generate as many times as you need.
-              </p>
-            </div>
-            <div style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)", borderRadius: "var(--radius-xl)", padding: "24px" }}>
-              <h3 className="text-lg font-medium mb-3" style={{ color: "var(--color-text)" }}>Can I combine this with the character headcanon generator?</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-                Yes. Generate a character headcanon first to establish who your character is, then use this tool to place them in a specific situation. The{" "}
-                <Link href="/character-headcanon-generator/">character headcanon generator</Link>
-                {" "}and this tool work well as a pair.
-              </p>
-            </div>
           </div>
         </div>
       </section>

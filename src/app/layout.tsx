@@ -4,6 +4,7 @@ import { DM_Sans, DM_Serif_Display } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import CookieConsent from "@/components/CookieConsent";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     title: "Character Headcanon Generator — Free, Instant & Any Fandom",
     description: "Free character headcanon generator for fanfiction writers, roleplayers, and fandom fans. Build backstories, quirks, and relationships for any character instantly. No signup.",
     url: "https://headcanonspace.com",
-    siteName: "Headcanon Space",
+    siteName: "HeadcanonSpace",
     locale: "en_US",
     type: "website",
   },
@@ -78,7 +79,7 @@ export default function RootLayout({
               {/* Brand Col */}
               <div>
                 <p className="text-xl mb-3" style={{ fontFamily: "var(--font-serif)", color: "#fff" }}>
-                  Headcanon Space
+                  HeadcanonSpace
                 </p>
                 <p className="text-sm leading-relaxed max-w-[280px]">
                   Explore different types of headcanon generators to create unique
@@ -138,6 +139,9 @@ export default function RootLayout({
                     <Link href="/privacy-policy/" className="text-sm hover:text-white transition-colors">Privacy Policy</Link>
                   </li>
                   <li>
+                    <CookieSettingsButton />
+                  </li>
+                  <li>
                     <Link href="/terms-of-service/" className="text-sm hover:text-white transition-colors">Terms of Service</Link>
                   </li>
                 </ul>
@@ -147,7 +151,7 @@ export default function RootLayout({
 
             {/* Bottom Copyright */}
             <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px]" style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }}>
-              <p>© {new Date().getFullYear()} Headcanon Generator. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} HeadcanonSpace. All rights reserved.</p>
             </div>
           </div>
         </footer>

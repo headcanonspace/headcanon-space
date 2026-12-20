@@ -21,11 +21,11 @@ export default function HeadcanonIdeasPage() {
     "headline": "50 Headcanon Ideas for Any Character or Fandom",
     "author": {
       "@type": "Organization",
-      "name": "Headcanon Space Team"
+      "name": "HeadcanonSpace Team"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Headcanon Space",
+      "name": "HeadcanonSpace",
       "url": "https://headcanonspace.com"
     },
     "datePublished": "2026-05-29",

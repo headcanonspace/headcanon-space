@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Headcanon Space — Free Character Headcanon Generator",
-  description: "Learn about Headcanon Space — a free character headcanon generator built for fanfiction writers, roleplayers, and fandom creators. No signup, no paywalls, any fandom.",
+  title: "About HeadcanonSpace — Free Character Headcanon Generator",
+  description: "Learn about HeadcanonSpace — a free character headcanon generator built for fanfiction writers, roleplayers, and fandom creators. No signup, no paywalls, any fandom.",
   alternates: {
     canonical: "https://headcanonspace.com/about/",
   },
@@ -17,19 +17,19 @@ export default function AboutPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Organization",
-            "name": "Headcanon Space",
+            "name": "HeadcanonSpace",
             "url": "https://headcanonspace.com",
             "description": "Free headcanon generator tools for fandom writers and roleplayers."
           })
         }}
       />
       <div className="mx-auto max-w-[760px] px-6 py-16 md:py-24 animate-fade-up prose-page">
-        <h1>About Headcanon Space</h1>
+        <h1>About HeadcanonSpace</h1>
         
         <div className="mt-8">
           <section>
             <p>
-              <strong>Welcome to Headcanon Space</strong> - your go-to online tool for generating creative, fandom-inspired headcanons. Our mission is simple: to provide writers, roleplayers, and creators with a fun, fast, and easy-to-use platform to explore unique story settings and character dynamics.
+              <strong>Welcome to HeadcanonSpace</strong> - your go-to online tool for generating creative, fandom-inspired headcanons. Our mission is simple: to provide writers, roleplayers, and creators with a fun, fast, and easy-to-use platform to explore unique story settings and character dynamics.
             </p>
             <p>
               We built this completely free, web-based tool because we wanted everyone to have instant access to storytelling inspiration without needing to sign up, log in, or navigate complicated interfaces.
@@ -52,7 +52,7 @@ export default function AboutPage() {
               Writers and roleplayers often run into the same problem: they want to explore a new scenario, but they hit a creative roadblock. Finding good prompts online usually involves scrolling through endless forums or social media threads.
             </p>
             <p>
-              We built Headcanon Space so anyone could press a button and immediately get randomized, specific prompts tailored to their storytelling needs.
+              We built HeadcanonSpace so anyone could press a button and immediately get randomized, specific prompts tailored to their storytelling needs.
             </p>
           </section>
 
@@ -60,7 +60,7 @@ export default function AboutPage() {
             <h2>Key Features</h2>
             <ul className="list-disc list-inside space-y-2">
               <li><strong>No login required:</strong> Start generating ideas instantly without any friction.</li>
-              <li><strong>Four distinct generators:</strong> Choose between Character, Relationship, Scenario, and Random modes.</li>
+              <li><strong>Seven distinct generators:</strong> Choose between Character, Relationship, Scenario, Random, Friendship, OC, and Sibling modes.</li>
               <li><strong>Unlimited generations:</strong> Discover infinite unique prompt combinations for free.</li>
               <li><strong>Mobile-friendly design:</strong> The site works flawlessly on phones, tablets, and desktops.</li>
               <li><strong>Privacy first:</strong> We don't save your custom character names or personal story inputs.</li>
@@ -70,7 +70,7 @@ export default function AboutPage() {
           <section>
             <h2>Commitment to Free Tools</h2>
             <p>
-              We strongly believe that creative tools for the fandom community should remain free. Headcanon Space is, and always will be, completely free to use. Keeping the tool fast, accessible, and simple is our deliberate choice.
+              We strongly believe that creative tools for the fandom community should remain free. HeadcanonSpace is, and always will be, completely free to use. Keeping the tool fast, accessible, and simple is our deliberate choice.
             </p>
           </section>
         </div>

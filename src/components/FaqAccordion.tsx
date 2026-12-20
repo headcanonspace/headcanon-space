@@ -21,6 +21,10 @@ const defaultFaqs: FAQItem[] = [
     answer: "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a specific vibe or 'tone' (like Angst or Fluff). The engine instantly synthesizes fully unique narrative prompts for you to use."
   },
   {
+    question: "Is this an AI headcanon generator?",
+    answer: "No. HeadcanonSpace uses curated templates instead of open-ended AI. You get instant headcanons without writing a chatbot prompt, and results stay focused on your character, tone, and fandom."
+  },
+  {
     question: "Is this tool completely free to use?",
     answer: "Yes! All of our generators, including Character, Relationship, and Scenario headcanons, are 100% free with unlimited generation and no signup required."
   },

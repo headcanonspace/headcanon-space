@@ -51,7 +51,7 @@ const relationshipFaqs = [
   },
   {
     question: "Can I generate multiple headcanons at once?",
-    answer: "Yes. Click Generate again to get a new set of ideas. Each click produces a unique result from the curated template pool, no limits on how many you can create."
+    answer: "Yes. Click Generate again to get a new set of ideas. Each click gives a fresh mix from the curated template pool, with no limits on how many you can create. Results can repeat over time."
   }
 ];
 
@@ -117,7 +117,7 @@ export default function RelationshipHeadcanonGeneratorPage() {
                 "name": "Can I generate multiple headcanons at once?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Click Generate again to get a new set of ideas. Each click produces a unique result from the curated template pool, no limits on how many you can create."
+                  "text": "Yes. Click Generate again to get a new set of ideas. Each click gives a fresh mix from the curated template pool, with no limits on how many you can create. Results can repeat over time."
                 }
               }
             ]

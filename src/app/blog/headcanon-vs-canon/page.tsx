@@ -3,14 +3,14 @@ import type { Metadata } from "next";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: "What Is a Headcanon? Headcanon vs Canon vs Fanfiction Explained",
-  description: "What is a headcanon? This guide explains headcanon vs canon vs fanfiction clearly with examples — so you can use these terms correctly in any fandom discussion.",
+  title: "Headcanon vs Canon vs Fanfiction Explained",
+  description: "Headcanon vs canon vs fanfiction explained clearly with examples, so you can use these terms correctly in any fandom discussion.",
   alternates: {
     canonical: "https://headcanonspace.com/blog/headcanon-vs-canon/",
   },
   openGraph: {
-    title: "What Is a Headcanon? Headcanon vs Canon vs Fanfiction Explained",
-    description: "What is a headcanon? This guide explains headcanon vs canon vs fanfiction clearly with examples — so you can use these terms correctly in any fandom discussion.",
+    title: "Headcanon vs Canon vs Fanfiction Explained",
+    description: "Headcanon vs canon vs fanfiction explained clearly with examples, so you can use these terms correctly in any fandom discussion.",
     url: "/blog/headcanon-vs-canon/",
   },
 };
@@ -24,16 +24,16 @@ export default function HeadcanonVsCanonPage() {
         "@id":
           "https://headcanonspace.com/blog/headcanon-vs-canon/#article",
         headline:
-          "Headcanon vs Canon vs Fanfiction: What's the Difference?",
+          "Headcanon vs Canon vs Fanfiction Explained",
         description:
           "Confused about headcanon vs canon vs fanfiction? This guide explains each term clearly with examples so you can use them correctly in fandom discussions.",
         author: {
           "@type": "Person",
-          name: "Headcanon Space Team",
+          name: "HeadcanonSpace Team",
         },
         publisher: {
           "@type": "Organization",
-          name: "Headcanon Space",
+          name: "HeadcanonSpace",
         },
         datePublished: "2026-05-27",
         mainEntityOfPage:
@@ -151,7 +151,7 @@ export default function HeadcanonVsCanonPage() {
                 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-[1.12] text-[var(--color-text)]"
                 style={{ fontFamily: "var(--font-serif)" }}
               >
-                Headcanon vs Canon vs Fanfiction: What&apos;s the Difference?
+                Headcanon vs Canon vs Fanfiction Explained
               </h1>
 
               <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed max-w-xl">

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact | Headcanon Generator",
+  title: "Contact | HeadcanonSpace",
   description: "Get in touch with us for any questions, suggestions, or feedback.",
   alternates: {
     canonical: "https://headcanonspace.com/contact/",
@@ -23,32 +24,44 @@ export default function ContactPage() {
         <section>
           <h2>How Can We Help?</h2>
           <p>
-            Since Headcanon Space is managed by a very small, passionate team, we prioritize specific types of feedback:
+            Since HeadcanonSpace is managed by a very small, passionate team, we prioritize specific types of feedback:
           </p>
           <ul className="list-disc list-inside space-y-3 mt-4">
-            <li><strong>🐞 Bug Reports:</strong> Is a generator spitting out broken sentences? Did styling break on your phone? Let us know!</li>
-            <li><strong>✨ Feature Requests:</strong> Want a specific fandom trope added? A new color scheme? A dedicated "Found Family" generator? Drop your ideas.</li>
-            <li><strong>💬 General Feedback:</strong> Tell us what you love or what you feel is missing from the experience.</li>
+            <li><strong>Bug Reports:</strong> Is a generator spitting out broken sentences? Did styling break on your phone? Let us know!</li>
+            <li><strong>Feature Requests:</strong> Want a specific fandom trope added? A new color scheme? A dedicated "Found Family" generator? Drop your ideas.</li>
+            <li><strong>General Feedback:</strong> Tell us what you love or what you feel is missing from the experience.</li>
           </ul>
         </section>
 
         <section>
           <h2>Get in Touch</h2>
           <p>
-            The absolute best way to reach us is via email. We read every single message.
+            The best way to reach us is by email at{" "}
+            <a href="mailto:hello@headcanonspace.com" className="underline hover:opacity-80">
+              hello@headcanonspace.com
+            </a>
+            .
           </p>
           <div className="mt-6 p-6 rounded-xl flex items-center gap-4" style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)" }}>
-            <span className="flex items-center justify-center w-12 h-12 rounded-full text-xl" style={{ background: "var(--color-primary-lt)", color: "var(--color-primary)" }}>✉️</span>
+            <span className="flex items-center justify-center w-12 h-12 rounded-full text-xl" style={{ background: "var(--color-primary-lt)", color: "var(--color-primary)" }}>
+              <Mail className="size-5" aria-hidden="true" />
+            </span>
             <div>
-              <p className="font-medium text-[16px] cursor-pointer hover:underline" style={{ color: "var(--color-text)" }}>your@email.com</p>
-              <p className="text-[14px]" style={{ color: "var(--color-ink-4)" }}>We aim to respond within 24-48 hours.</p>
+              <a
+                href="mailto:hello@headcanonspace.com"
+                className="font-medium text-[16px] hover:underline"
+                style={{ color: "var(--color-text)" }}
+              >
+                hello@headcanonspace.com
+              </a>
+              <p className="text-[14px]" style={{ color: "var(--color-ink-4)" }}>Send bug reports, feature ideas, or general feedback.</p>
             </div>
           </div>
         </section>
 
         <section>
           <div className="prose-callout mt-8 text-[14px]">
-            Please note: As a free platform, we cannot always respond immediately. However, if your email includes a bug report or a feature suggestion, rest assured it has been logged and we are actively looking into it!
+            We do not promise a reply or a reply time. Clear details help fix faster. Do not send passwords or sensitive personal information.
           </div>
         </section>
       </div>

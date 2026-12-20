@@ -11,53 +11,97 @@ export default function FeedbackForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [company, setCompany] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [validationError, setValidationError] = useState("");
+  const [sendFailed, setSendFailed] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!message.trim()) return;
+    setValidationError("");
+    setSendFailed(false);
+
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
+
+    if (trimmedName.length > 80) {
+      setValidationError("Name must be 80 characters or fewer.");
+      return;
+    }
+
+    if (trimmedEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      setValidationError("Please enter a valid email address.");
+      return;
+    }
+
+    if (trimmedMessage.length < 10 || trimmedMessage.length > 3000) {
+      setValidationError("Message must be between 10 and 3000 characters.");
+      return;
+    }
 
     setSubmitting(true);
 
-    // Simulate database write / api call
-    setTimeout(() => {
+    try {
+      const formData = new FormData();
+      formData.append("category", category);
+      formData.append("name", trimmedName);
+      formData.append("email", trimmedEmail);
+      formData.append("message", trimmedMessage);
+      formData.append("company", company);
+
+      const res = await fetch("/feedback.php", {
+        method: "POST",
+        body: formData,
+      });
+
+      let data: { ok?: boolean } | null = null;
+      try {
+        data = await res.json();
+      } catch {
+        data = null;
+      }
+
+      if (res.status === 200 && data?.ok === true) {
+        setSuccess(true);
+        setName("");
+        setEmail("");
+        setMessage("");
+        setCompany("");
+      } else {
+        setSendFailed(true);
+      }
+    } catch {
+      setSendFailed(true);
+    } finally {
       setSubmitting(false);
-      setSuccess(true);
-      // Reset form fields
-      setName("");
-      setEmail("");
-      setMessage("");
-    }, 1200);
+    }
   };
 
-  const categories: { id: FeedbackCategory; label: string; icon: React.ReactNode; desc: string; emoji: string }[] = [
+  const categories: { id: FeedbackCategory; label: string; icon: React.ReactNode; desc: string }[] = [
     {
       id: "general",
       label: "General",
-      emoji: "💬",
-      icon: <MessageSquare className="size-4" />,
+      icon: <MessageSquare className="size-4" aria-hidden="true" />,
       desc: "Love the site? Have general thoughts? Share them here.",
     },
     {
       id: "bug",
       label: "Bug Report",
-      emoji: "🐞",
-      icon: <AlertTriangle className="size-4" />,
+      icon: <AlertTriangle className="size-4" aria-hidden="true" />,
       desc: "Found something broken? Let us know so we can fix it.",
     },
     {
       id: "feature",
       label: "Idea / Feature",
-      emoji: "✨",
-      icon: <Lightbulb className="size-4" />,
+      icon: <Lightbulb className="size-4" aria-hidden="true" />,
       desc: "Suggest new generators, tropes, or user features.",
     },
     {
       id: "other",
       label: "Other",
-      emoji: "❓",
-      icon: <HelpCircle className="size-4" />,
+      icon: <HelpCircle className="size-4" aria-hidden="true" />,
       desc: "Anything else that doesn't fit the above.",
     },
   ];
@@ -73,7 +117,7 @@ export default function FeedbackForm() {
             className="w-16 h-16 rounded-full flex items-center justify-center text-3xl animate-bounce"
             style={{ background: "var(--color-primary-lt)", color: "var(--color-primary)" }}
           >
-            🎉
+            <CheckCircle2 className="size-8" aria-hidden="true" />
           </div>
         </div>
         
@@ -81,11 +125,11 @@ export default function FeedbackForm() {
           className="text-2xl font-semibold mb-3" 
           style={{ color: "var(--color-text)" }}
         >
-          Feedback Submitted!
+          Feedback sent
         </h2>
         
         <p className="mb-8 max-w-[420px] mx-auto text-[14.5px] leading-relaxed" style={{ color: "var(--color-ink-3)" }}>
-          Thank you so much! We read every submission. Your input helps us make Headcanon Space even better for all writers and creators.
+          Thank you. Your feedback was sent to hello@headcanonspace.com.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -117,6 +161,20 @@ export default function FeedbackForm() {
       className="p-6 md:p-8 rounded-2xl shadow-sm space-y-6"
       style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)" }}
     >
+      {/* Honeypot field */}
+      <div style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }} aria-hidden="true">
+        <label htmlFor="company">Company</label>
+        <input
+          type="text"
+          id="company"
+          name="company"
+          tabIndex={-1}
+          autoComplete="off"
+          value={company}
+          onChange={(e) => setCompany(e.target.value)}
+        />
+      </div>
+
       {/* Category selector */}
       <div>
         <label 
@@ -145,7 +203,7 @@ export default function FeedbackForm() {
                   <span className="text-[14px] font-medium" style={{ color: isSelected ? "var(--color-primary)" : "var(--color-text)" }}>
                     {cat.label}
                   </span>
-                  <span className="text-lg">{cat.emoji}</span>
+                  <span style={{ color: isSelected ? "var(--color-primary)" : "var(--color-ink-4)" }}>{cat.icon}</span>
                 </div>
                 <p 
                   className="text-[11px] leading-snug" 
@@ -237,21 +295,45 @@ export default function FeedbackForm() {
         />
       </div>
 
+      {validationError && (
+        <p className="text-[13.5px] text-rose-600" role="alert">
+          {validationError}
+        </p>
+      )}
+
+      {sendFailed && (
+        <p className="text-[13.5px] text-rose-600" role="alert">
+          Your feedback could not be sent. Please email{" "}
+          <a href="mailto:hello@headcanonspace.com" className="underline">
+            hello@headcanonspace.com
+          </a>{" "}
+          directly.
+        </p>
+      )}
+
       {/* Submit Button */}
       <button
         type="submit"
-        disabled={submitting || !message.trim()}
+        disabled={submitting}
         className="btn-primary cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {submitting ? (
           <>
             <Loader2 className="animate-spin size-5 mr-1" />
-            Submitting...
+            Sending...
           </>
         ) : (
           "Submit Feedback"
         )}
       </button>
+
+      <p className="text-[12.5px] leading-relaxed" style={{ color: "var(--color-ink-4)" }}>
+        We keep feedback for up to 12 months, then delete it. See our{" "}
+        <Link href="/privacy-policy/" className="underline hover:opacity-80">
+          Privacy Policy
+        </Link>
+        .
+      </p>
     </form>
   );
 }

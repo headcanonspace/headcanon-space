@@ -7,28 +7,37 @@ export default function CookieConsent() {
   const [isVisible, setIsVisible] = useState(false);
 
   const loadScripts = () => {
-    // 1. GA4 Script tag
-    const gaScript = document.createElement("script");
-    gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-0S0GHTYEEB";
-    gaScript.async = true;
-    document.head.appendChild(gaScript);
+    if (!document.getElementById("hc-ga-script")) {
+      // 1. GA4 Script tag
+      const gaScript = document.createElement("script");
+      gaScript.id = "hc-ga-script";
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-0S0GHTYEEB";
+      gaScript.async = true;
+      document.head.appendChild(gaScript);
+    }
 
-    // 2. GA4 Initialization tag
-    const gaInitScript = document.createElement("script");
-    gaInitScript.innerHTML = `
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-0S0GHTYEEB');
-    `;
-    document.head.appendChild(gaInitScript);
+    if (!document.getElementById("hc-ga-init")) {
+      // 2. GA4 Initialization tag
+      const gaInitScript = document.createElement("script");
+      gaInitScript.id = "hc-ga-init";
+      gaInitScript.innerHTML = `
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0S0GHTYEEB');
+      `;
+      document.head.appendChild(gaInitScript);
+    }
 
-    // 3. AdSense script tag
-    const adsScript = document.createElement("script");
-    adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
-    adsScript.async = true;
-    adsScript.crossOrigin = "anonymous";
-    document.head.appendChild(adsScript);
+    if (!document.getElementById("hc-adsense-script")) {
+      // 3. AdSense script tag
+      const adsScript = document.createElement("script");
+      adsScript.id = "hc-adsense-script";
+      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
+      adsScript.async = true;
+      adsScript.crossOrigin = "anonymous";
+      document.head.appendChild(adsScript);
+    }
   };
 
   useEffect(() => {
@@ -38,6 +47,15 @@ export default function CookieConsent() {
     } else if (consent === "accepted") {
       loadScripts();
     }
+
+    const handleOpenSettings = () => {
+      setIsVisible(true);
+    };
+
+    window.addEventListener("headcanonspace:open-cookie-settings", handleOpenSettings);
+    return () => {
+      window.removeEventListener("headcanonspace:open-cookie-settings", handleOpenSettings);
+    };
   }, []);
 
   const handleAccept = () => {
@@ -47,8 +65,14 @@ export default function CookieConsent() {
   };
 
   const handleDecline = () => {
+    const scriptsLoaded = Boolean(
+      document.getElementById("hc-ga-script") || document.getElementById("hc-adsense-script")
+    );
     localStorage.setItem("cookie_consent", "declined");
     setIsVisible(false);
+    if (scriptsLoaded) {
+      window.location.reload();
+    }
   };
 
   if (!isVisible) return null;
