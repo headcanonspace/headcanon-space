@@ -78,13 +78,13 @@ export default function BlogListing() {
       image: "/images/blog/how-to-write-headcanons.svg",
     },
     {
-      title: "What Is a Headcanon? Meaning, Examples, and How to Write One",
+      title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
       description:
-        "Learn what a headcanon is, see clear examples, and discover how to write better character and story headcanons for fanfiction and roleplay.",
+        "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
       href: "/blog/what-is-a-headcanon/",
-      date: "April 23, 2026",
+      date: "December 20, 2026",
       author: "HeadcanonSpace Team",
-      readTime: "5 min read",
+      readTime: "7 min read",
       category: "Fandom Culture",
       emoji: "💡",
       gradient: "bg-purple-50/50",

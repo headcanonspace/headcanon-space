@@ -3,35 +3,79 @@ import type { Metadata } from "next";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: "What Is a Headcanon? Meaning, Examples, and How to Write One",
+  title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
   description:
-    "Learn what a headcanon is, see clear examples, and discover how to write better character and story headcanons for fanfiction and roleplay.",
+    "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
   alternates: {
     canonical: "https://headcanonspace.com/blog/what-is-a-headcanon/",
   },
   openGraph: {
-    title: "What Is a Headcanon? Meaning, Examples, and How to Write One",
+    title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
     description:
-      "A complete beginner-friendly guide to headcanon meaning, examples, writing tips, and use cases for fanfiction and roleplay.",
+      "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
     url: "/blog/what-is-a-headcanon/",
   },
 };
 
 export default function WhatIsAHeadcanonPage() {
+  const faqs = [
+    {
+      question: "What is a headcanon in simple words?",
+      answer:
+        "A headcanon is your personal idea about a character, relationship, or story world that canon has not officially confirmed. For example: Sana is quiet in canon, so your headcanon might explain what she writes in her notebook.",
+    },
+    {
+      question: "Is headcanon the same as fanfiction?",
+      answer:
+        "No. A headcanon is usually a short idea or interpretation. Fanfiction is a complete story written by a fan. Many fanfiction scenes start from one headcanon and grow it into dialogue, action, and plot.",
+    },
+    {
+      question: "Can a headcanon be wrong?",
+      answer:
+        "A canon-friendly headcanon expands canon. An AU headcanon reimagines it on purpose. New canon can also joss an idea by proving it wrong, so label which kind yours is.",
+    },
+    {
+      question: "Can I use a headcanon generator for roleplay?",
+      answer:
+        "Yes. A generator gives quick motivations, emotional hooks, and scene starters before a session. Pick one idea, adjust it to your character, and let the other players react to it in the scene.",
+    },
+    {
+      question: "What makes a headcanon feel believable?",
+      answer:
+        "Use this checklist: one specific behavior readers can see, one emotional reason behind it, and one clear scene. If any part is missing, the idea usually feels vague.",
+    },
+    {
+      question: "What is fanon, and how is it different from a headcanon?",
+      answer:
+        "A headcanon belongs to one fan. Fanon is an idea many fans share, repeat, and treat as a common truth inside the fandom. Fanon is still fan-made and not official, even when it is very popular.",
+    },
+    {
+      question: "Where does the word headcanon come from?",
+      answer:
+        'It joins "head," your own mind, with "canon," the official story. Fans used the word on LiveJournal by 2007, and short headcanon posts later spread widely on Tumblr.',
+    },
+    {
+      question: "Is it headcanon or head cannon?",
+      answer:
+        'Use headcanon, one word. You may also see "head canon." Canon with one "n" means the official story, while a cannon with two n\'s is a weapon.',
+    },
+  ];
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article",
+        "@type": "BlogPosting",
         "@id": "https://headcanonspace.com/blog/what-is-a-headcanon/#article",
-        headline: "What Is a Headcanon? Meaning, Examples, and How to Write One",
+        headline: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
         description:
-          "Learn what a headcanon is, see clear examples, and discover how to write better character and story headcanons for fanfiction and roleplay.",
+          "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
         datePublished: "2026-04-23",
-        dateModified: "2026-05-18",
+        dateModified: "2026-12-20",
         author: {
           "@type": "Organization",
           name: "HeadcanonSpace Team",
+          url: "https://headcanonspace.com/about/",
         },
         publisher: {
           "@type": "Organization",
@@ -39,62 +83,47 @@ export default function WhatIsAHeadcanonPage() {
         },
         mainEntityOfPage:
           "https://headcanonspace.com/blog/what-is-a-headcanon/",
+        url: "https://headcanonspace.com/blog/what-is-a-headcanon/",
+        inLanguage: "en",
+        articleSection: "Blog Guides",
       },
       {
         "@type": "FAQPage",
         "@id": "https://headcanonspace.com/blog/what-is-a-headcanon/#faq",
-        mainEntity: [
+        mainEntity: faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
           {
-            "@type": "Question",
-            name: "What is a headcanon in simple words?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "A headcanon is your personal idea about a character, relationship, or story world that is not officially confirmed in canon.",
-            },
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://headcanonspace.com/",
           },
           {
-            "@type": "Question",
-            name: "Is headcanon the same as fanfiction?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Not exactly. A headcanon is usually a concept or interpretation, while fanfiction is a full written story. A headcanon can become a fanfiction scene or plot.",
-            },
+            "@type": "ListItem",
+            position: 2,
+            name: "Blog Guides",
+            item: "https://headcanonspace.com/blog/",
           },
           {
-            "@type": "Question",
-            name: "Can I use a headcanon generator for roleplay?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yes. A headcanon generator is useful for roleplay because it gives quick character hooks, emotional dynamics, and scene ideas you can use in sessions.",
-            },
+            "@type": "ListItem",
+            position: 3,
+            name: "What Is a Headcanon?",
+            item: "https://headcanonspace.com/blog/what-is-a-headcanon/",
           },
         ],
       },
     ],
   };
-
-  const faqs = [
-    {
-      question: "What is a headcanon in simple words?",
-      answer: "It is your personal idea about a character or story world that is not officially confirmed in canon."
-    },
-    {
-      question: "Is headcanon the same as fanfiction?",
-      answer: "No. Headcanon is usually a concept. Fanfiction is a complete story. A headcanon often becomes the foundation for fanfiction."
-    },
-    {
-      question: "Can a headcanon be wrong?",
-      answer: "It can conflict with canon, but it is not \"wrong\" as a creative interpretation. The key is clarity: know whether you are expanding canon or intentionally reimagining it."
-    },
-    {
-      question: "Can I use a headcanon generator for roleplay?",
-      answer: "Yes. It is one of the fastest ways to get fresh motivations, emotional hooks, and scene starters before a session."
-    },
-    {
-      question: "What makes a headcanon feel believable?",
-      answer: "Specific behavior + emotional reason + context. When all three are present, the headcanon feels natural and easy to write."
-    }
-  ];
 
   return (
     <>
@@ -138,11 +167,11 @@ export default function WhatIsAHeadcanonPage() {
               <Link href="/about/" className="underline decoration-slate-300 hover:text-[var(--color-primary)] hover:decoration-[var(--color-primary)] transition-colors">
                 HeadcanonSpace Team
               </Link>{" "}
-              · April 23, 2026
+              · Published April 23, 2026 · Updated December 20, 2026
             </p>
 
             <p className="text-[var(--color-text-muted)] text-base sm:text-lg leading-relaxed max-w-xl">
-              A clear guide to headcanon meaning, examples, and practical writing tips for fanfiction, roleplay, and fandom storytelling.
+              New to fandom words? Start here, then use the idea in fanfiction, roleplay, or your own character notes.
             </p>
           </div>
 
@@ -157,460 +186,309 @@ export default function WhatIsAHeadcanonPage() {
 
               {/* Main image card wrapper */}
               <div className="w-full h-full relative overflow-hidden rounded-3xl border border-[var(--color-border)] bg-white shadow-md flex items-center justify-center transition-all duration-300 hover:scale-[1.01] hover:shadow-lg">
-
-              <img
-                src="/images/blog/what-is-a-headcanon.svg"
-                alt="Fandom Culture Illustration"
-                className="w-full h-full object-cover"
-              />
+                <img
+                  src="/images/blog/what-is-a-headcanon.svg"
+                  alt="Fandom Culture Illustration"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
       {/* Main Article Content Container (Narrow, Readable Layout) */}
       <article className="mx-auto max-w-[740px] px-6 pb-20 relative">
 
-        {/* Intro Section - Redesigned as a Premium Editorial Callout Card */}
+        {/* Intro Section - Editorial Callout Card */}
         <section className="relative border-l-4 border-[var(--color-primary)] bg-slate-50 p-6 sm:p-8 rounded-r-3xl rounded-l-md shadow-xs mb-12 transition-all hover:bg-slate-100/70">
-          <h2
-            className="text-xl sm:text-2xl font-extrabold text-[var(--color-text)] tracking-tight mb-4 animate-fade-up"
-            style={{ fontFamily: "var(--font-serif)" }}
-          >
-            What is a headcanon?
-          </h2>
           <p
             className="text-slate-700 text-base sm:text-lg leading-relaxed font-normal"
             style={{ fontFamily: "var(--font-sans)" }}
           >
-            <span className="float-left mr-3.5 mt-1.5 flex items-center justify-center w-14 h-14 rounded-2xl bg-[var(--color-primary)] text-white text-3xl font-extrabold font-serif shadow-xs select-none">
-              A
-            </span>
-            <strong>headcanon</strong> is a personal interpretation about a
-            fictional character, relationship, or world that is not officially
-            confirmed by the source material. Fans use headcanons to explore
-            character depth, fill story gaps, and imagine new scenarios.
+            A headcanon is your personal idea about a character, relationship, or story world that the official story has not confirmed. It is how you fill the gaps canon leaves open. When many fans share the same idea, it can grow into fanon, which this guide also explains.
           </p>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            What is a headcanon in fandom culture?
+            Why fans use headcanons
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            In fandom communities, a headcanon is how you interpret details that
-            canon leaves open. Canon shows official facts: what happened, who
-            said what, and which relationships are confirmed. A headcanon starts
-            where official information stops. It helps fans answer questions
-            like: Why does this character react that way? What habits do they
-            have off-screen? How does a relationship work when no one else is
-            watching?
+            Canon is the official story. It tells you what happened, who said what, and which relationships are confirmed. A headcanon starts where that official information stops.
           </p>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            This is why headcanons are so common in fanfiction and roleplay.
-            They give emotional and behavioral logic to stories. A good
-            headcanon does not need to rewrite canon completely. It simply adds
-            believable depth. For example, if a character is always composed in
-            public, your headcanon might be that they use routines to manage
-            anxiety in private. That does not break canon. It expands it.
+            Fans use headcanons to answer small questions the story never answers. Why does this character react that way? What habits do they have off-screen? How does this relationship work when no one else is watching?
           </p>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            If you want quick ideas while building these interpretations, start
-            with the{" "}
-            <Link 
-              href="/" 
+            A canon-friendly headcanon fills a gap without breaking canon. If a character is always calm in public, your idea might be that she follows strict routines in private to stay calm. Some fans also use these ideas to reimagine canon in an AU (alternate universe).
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            This is why headcanons are so common in fanfiction and roleplay. They give a clear reason for what a character does in a scene.
+          </p>
+        </section>
+
+        <section className="space-y-4 mb-10">
+          <h2 className="section__h2 mb-4">
+            Where does the word headcanon come from?
+          </h2>
+          <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] mb-2">
+            Head + canon
+          </h3>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            The word joins two parts: &quot;head,&quot; meaning your own mind, and &quot;canon,&quot; meaning the official story. Put together, a headcanon is the version of the story that lives in your head.
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Fans were using the word on LiveJournal by 2007.{" "}
+            <a
+              href="https://www.dictionary.com/culture/slang/headcanon"
+              target="_blank"
+              rel="noopener noreferrer"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              headcanon generator
-            </Link>
-            . It is useful when you need inspiration but do not want to spend
-            an hour brainstorming from scratch.
+              Dictionary.com
+            </a>{" "}
+            records use since at least 2007, and{" "}
+            <a
+              href="https://fanlore.org/wiki/Headcanon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              Fanlore
+            </a>{" "}
+            tracks its fandom history. Short headcanon posts later spread widely on Tumblr. Early records do not credit one single inventor.
+          </p>
+          <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] mb-2 pt-2">
+            Headcanon or head cannon?
+          </h3>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Use headcanon, one word, with one &quot;n&quot; in canon. You may also see &quot;head canon,&quot; but &quot;head cannon&quot; with two n&apos;s is a spelling mistake. A cannon is a weapon. Canon, in fandom, means the official story.
           </p>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            Headcanon vs canon vs fanfiction
+            Canon vs headcanon vs fanon
           </h2>
-          
-          {/* High-End Comparative Card Deck */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-10 items-stretch">
-            {/* Canon Card - Baseline */}
-            <div className="bg-slate-50/70 border border-slate-200/60 p-6 sm:p-8 rounded-3xl transition-all duration-300 hover:-translate-y-1.5 hover:shadow-md hover:bg-slate-50 flex flex-col justify-between animate-fade-up">
-              <div>
-                <span className="text-[10px] font-extrabold tracking-[2px] uppercase text-slate-400 mb-5 block select-none">
-                  Official Baseline
-                </span>
-                <div className="flex items-center gap-2 mb-3">
-                  <svg className="w-5 h-5 text-slate-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                  </svg>
-                  <h3 className="text-lg font-extrabold text-[var(--color-text)] leading-tight">
-                    Canon
-                  </h3>
-                </div>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  Official content from the original source.
-                </p>
-              </div>
-            </div>
-
-            {/* Headcanon Card - Creative Bridge (Highlighted Star!) */}
-            <div className="bg-white border-2 border-[var(--color-primary)] p-6 sm:p-8 rounded-3xl shadow-xs transition-all duration-300 hover:-translate-y-2.5 hover:shadow-xl hover:bg-indigo-50/10 flex flex-col justify-between relative overflow-hidden animate-fade-up ring-4 ring-indigo-50">
-              <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-50/40 rounded-full -mr-8 -mt-8 -z-10" />
-              <div>
-                <span className="inline-flex items-center gap-1.5 text-[var(--color-primary)] text-[10px] font-extrabold tracking-[2px] uppercase mb-5 select-none">
-                  <svg className="w-2.5 h-2.5 fill-current shrink-0" viewBox="0 0 24 24">
-                    <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.858 1.4-8.168L.132 9.21l8.2-1.192L12 .587z" />
-                  </svg>
-                  Creative Bridge
-                </span>
-                <div className="flex items-center gap-2 mb-3">
-                  <svg className="w-5 h-5 text-[var(--color-primary)] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                  </svg>
-                  <h3 className="text-lg font-extrabold text-[var(--color-primary)] leading-tight">
-                    Headcanon
-                  </h3>
-                </div>
-                <p className="text-slate-800 text-sm sm:text-base font-semibold leading-relaxed">
-                  Personal interpretation not officially confirmed.
-                </p>
-              </div>
-            </div>
-
-            {/* Fanfiction Card - Expanded Narrative */}
-            <div className="bg-slate-50/70 border border-slate-200/60 p-6 sm:p-8 rounded-3xl transition-all duration-300 hover:-translate-y-1.5 hover:shadow-md hover:bg-slate-50 flex flex-col justify-between animate-fade-up">
-              <div>
-                <span className="text-[10px] font-extrabold tracking-[2px] uppercase text-slate-400 mb-5 block select-none">
-                  Expanded Story
-                </span>
-                <div className="flex items-center gap-2 mb-3">
-                  <svg className="w-5 h-5 text-slate-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.754 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                  </svg>
-                  <h3 className="text-lg font-extrabold text-[var(--color-text)] leading-tight">
-                    Fanfiction
-                  </h3>
-                </div>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  A complete story written by fans, often built using one or more headcanons.
-                </p>
-              </div>
-            </div>
-          </div>
-
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            The key split is{" "}
+            These words are close, but they are not the same. The examples use four invented characters: Mira, the team leader; Theo, her loyal friend; Sana, a quiet observer; and Eli, a confident speaker.
+          </p>
+          <div className="overflow-x-auto my-6">
+            <table className="w-full border border-[var(--color-border)] text-left text-sm sm:text-base">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Word</th>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Meaning</th>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Official?</th>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Example</th>
+                </tr>
+              </thead>
+              <tbody className="text-[var(--color-text-muted)]">
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2 font-semibold text-[var(--color-text)]">Canon</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Facts from the official story</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Yes</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Canon says Mira is the team leader.</td>
+                </tr>
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2 font-semibold text-[var(--color-text)]">Headcanon</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">One fan&apos;s personal idea, not confirmed</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">No</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Your headcanon: Mira writes tomorrow&apos;s plan at night because she fears missing a detail.</td>
+                </tr>
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2 font-semibold text-[var(--color-text)]">Fanon</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">An idea many fans in a community repeat</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">No</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Many fans write Theo as a terrible cook, even though canon never said so.</td>
+                </tr>
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2 font-semibold text-[var(--color-text)]">Fan theory</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">An evidence-based guess about a hidden fact or future reveal</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">No</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">A theory that Sana is secretly related to the villain.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Think of a headcanon as the bridge between canon facts and fan-made stories. You can keep it as a short idea, or grow it into a scene, a roleplay moment, or a full fanfiction arc. For the full comparison, read our guide to{" "}
             <Link
               href="/blog/headcanon-vs-canon/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              headcanon versus canon
+              headcanon vs canon explained
             </Link>
-            : one is fan reading, one is source fact. Think of headcanon as the bridge between canon facts and fan-created
-            stories. You can keep a headcanon as a short concept, or turn it
-            into a chapter, roleplay scene, or full fic arc.
+            .
           </p>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            Real examples of headcanons
+            How a headcanon becomes fanon, or gets jossed
           </h2>
-          <p className="text-[var(--color-text-muted)] leading-relaxed mb-6">
-            Here are simple, practical examples that show what a headcanon can
-            look like in different contexts. Need a starting point? Steal a spark from these{" "}
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            A headcanon starts with one fan. If other fans like it, they repeat it in posts, stories, and art. Over time, the idea can feel familiar inside one part of the fandom. That shared version is fanon. Fanon is still not official, even when many fans use it.
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Canon can also end a headcanon. When new official content proves an idea wrong, fans say the headcanon was <strong>jossed</strong>. For example, if you believed Eli could not swim, and a new episode shows him swimming well, your headcanon is jossed. You can drop it, or keep it in an AU where it still works.
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Sometimes creators later confirm a similar idea in the official story. Only the confirmed version then becomes canon. Until that happens, headcanon and fanon stay fan-made, no matter how loved they are.
+          </p>
+        </section>
+
+        <section className="space-y-4 mb-10">
+          <h2 className="section__h2 mb-4">
+            Simple examples of headcanons
+          </h2>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Here are five simple examples. Each one adds a small, believable detail. If you want a longer list to spark ideas, see our{" "}
             <Link
               href="/blog/headcanon-ideas/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              headcanon ideas and examples
+              50 headcanon ideas
             </Link>
-            :
+            .
           </p>
-          
-          <div className="space-y-4 my-8">
-            {/* Example 1 */}
-            <div className="group flex gap-4 p-5 rounded-2xl bg-slate-50/50 border border-slate-100/80 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] font-black text-xs shrink-0 mt-0.5 shadow-xs transition-transform duration-300 group-hover:scale-110 select-none">
-                01
-              </span>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed group-hover:text-slate-800 transition-colors">
-                A quiet character keeps a notebook of things they never say out
-                loud, which explains why they notice details others miss.
-              </p>
-            </div>
+          <ol className="list-decimal list-inside space-y-3 text-[var(--color-text-muted)] leading-relaxed pl-2">
+            <li>Sana keeps a notebook of things she never says out loud, which is why she notices details other people miss.</li>
+            <li>Mira and Theo text each other when they get home after a late mission.</li>
+            <li>Eli sounds confident in group scenes, but he secretly rehearses difficult conversations because he is afraid of saying the wrong thing.</li>
+            <li>In a school AU (alternate universe), Mira and Sana argue often, but they are the first to defend each other when outsiders criticize them.</li>
+            <li>After a major canon event, Theo makes tea at the same time each night and listens to the same playlist to stay calm.</li>
+          </ol>
 
-            {/* Example 2 */}
-            <div className="group flex gap-4 p-5 rounded-2xl bg-slate-50/50 border border-slate-100/80 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] font-black text-xs shrink-0 mt-0.5 shadow-xs transition-transform duration-300 group-hover:scale-110 select-none">
-                02
-              </span>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed group-hover:text-slate-800 transition-colors">
-                Two rivals memorize each other&apos;s routines, not to win, but
-                to make sure the other one gets home safely.
-              </p>
-            </div>
-
-            {/* Example 3 */}
-            <div className="group flex gap-4 p-5 rounded-2xl bg-slate-50/50 border border-slate-100/80 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] font-black text-xs shrink-0 mt-0.5 shadow-xs transition-transform duration-300 group-hover:scale-110 select-none">
-                03
-              </span>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed group-hover:text-slate-800 transition-colors">
-                A confident team leader secretly rehearses difficult
-                conversations beforehand because they are afraid of saying the
-                wrong thing.
-              </p>
-            </div>
-
-            {/* Example 4 */}
-            <div className="group flex gap-4 p-5 rounded-2xl bg-slate-50/50 border border-slate-100/80 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] font-black text-xs shrink-0 mt-0.5 shadow-xs transition-transform duration-300 group-hover:scale-110 select-none">
-                04
-              </span>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed group-hover:text-slate-800 transition-colors">
-                In an AU school setting, a pair that argues constantly is the
-                first to defend each other when outsiders criticize them.
-              </p>
-            </div>
-
-            {/* Example 5 */}
-            <div className="group flex gap-4 p-5 rounded-2xl bg-slate-50/50 border border-slate-100/80 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] font-black text-xs shrink-0 mt-0.5 shadow-xs transition-transform duration-300 group-hover:scale-110 select-none">
-                05
-              </span>
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed group-hover:text-slate-800 transition-colors">
-                After a major canon event, a character starts collecting harmless
-                routines (tea, playlists, small rituals) to stay grounded.
-              </p>
-            </div>
+          <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] pt-4 mb-2">
+            Canon says, headcanon adds
+          </h3>
+          <div className="overflow-x-auto my-4">
+            <table className="w-full border border-[var(--color-border)] text-left text-sm sm:text-base">
+              <thead className="bg-slate-50">
+                <tr>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Canon says</th>
+                  <th className="border border-[var(--color-border)] px-4 py-2 font-bold text-[var(--color-text)]">Headcanon adds</th>
+                </tr>
+              </thead>
+              <tbody className="text-[var(--color-text-muted)]">
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Mira leads the team.</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">She writes tomorrow&apos;s plan at night so no detail is missed.</td>
+                </tr>
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Theo is loyal to his friends.</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">He keeps spare chargers and snacks for everyone, just in case.</td>
+                </tr>
+                <tr>
+                  <td className="border border-[var(--color-border)] px-4 py-2">Sana notices small details.</td>
+                  <td className="border border-[var(--color-border)] px-4 py-2">She remembers what each friend ordered months ago.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Notice the pattern. Canon gives a fact. The headcanon adds a reason, a habit, or a private moment behind that fact.
+          </p>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            How to write a strong headcanon
+            Types of headcanons
           </h2>
-          <p className="text-[var(--color-text-muted)] leading-relaxed mb-8">
-            A strong headcanon is specific, emotionally clear, and easy to use
-            in scenes. You do not need perfect wording. You need a useful
-            concept that creates story movement. Strong examples follow a method, so use this{" "}
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Headcanons come in a few common types. One line each is enough here; the linked guides go deeper.
+          </p>
+          <ul className="list-disc list-inside space-y-2 text-[var(--color-text-muted)] leading-relaxed pl-2">
+            <li><strong className="text-[var(--color-text)]">Habit headcanons:</strong> small daily routines, like how a character makes tea or organizes a desk.</li>
+            <li><strong className="text-[var(--color-text)]">Backstory headcanons:</strong> events from a character&apos;s past that canon never showed.</li>
+            <li>
+              <strong className="text-[var(--color-text)]">Relationship headcanons:</strong> how two characters act together in private. Our{" "}
+              <Link
+                href="/blog/relationship-headcanons/"
+                className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+              >
+                relationship headcanons guide
+              </Link>{" "}
+              covers ships and friendships in depth.
+            </li>
+            <li><strong className="text-[var(--color-text)]">Comfort headcanons:</strong> soft details that make a character feel safe, calm, or cared for.</li>
+            <li><strong className="text-[var(--color-text)]">AU headcanons:</strong> AU means alternate universe, like a school or coffee-shop version of the cast.</li>
+            <li>
+              <strong className="text-[var(--color-text)]">OC headcanons:</strong> OC means original character, a character you created. Try the{" "}
+              <Link
+                href="/oc-headcanon-generator/"
+                className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+              >
+                OC headcanon generator
+              </Link>{" "}
+              for a starting point.
+            </li>
+            <li><strong className="text-[var(--color-text)]">Identity headcanons:</strong> personal readings of a fictional character&apos;s identity or background. Label them as your reading, not canon fact, and do not use them for real people.</li>
+          </ul>
+        </section>
+
+        <section className="space-y-4 mb-10">
+          <h2 className="section__h2 mb-4">
+            How to write one, in short
+          </h2>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            A strong headcanon has three parts. Start with one clear behavior. Add the emotional reason behind it. Then place it in a small scene where readers can see it happen.
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Avoid two common mistakes: an idea so vague that readers cannot see it, and too many traits in one idea. That is the short version. For the full method with examples, follow our{" "}
             <Link
               href="/blog/how-to-write-headcanons/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              step-by-step headcanon writing guide
+              step-by-step guide to writing headcanons
             </Link>
             .
           </p>
-          
-          {/* Custom Standalone Process Timeline Board */}
-          <div className="border-l-2 border-indigo-100/70 ml-5 my-8">
-            
-            {/* Step 1 */}
-            <div className="relative pl-8 pb-8 last:pb-0 animate-fade-up">
-              <span className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-2xl bg-[var(--color-primary)] text-white font-black text-sm -ml-[21px] border-4 border-white shadow-xs select-none">
-                1
-              </span>
-              <div className="bg-slate-50/40 border border-slate-100/50 p-5 rounded-2xl transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-                <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] mb-2">
-                  1) Start with one clear behavior
-                </h3>
-                <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Pick one behavior that feels true to the character: avoiding eye
-                  contact, over-preparing, joking under stress, protecting others at
-                  personal cost.
-                </p>
-              </div>
-            </div>
-
-            {/* Step 2 */}
-            <div className="relative pl-8 pb-8 last:pb-0 animate-fade-up">
-              <span className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-2xl bg-[var(--color-primary)] text-white font-black text-sm -ml-[21px] border-4 border-white shadow-xs select-none">
-                2
-              </span>
-              <div className="bg-slate-50/40 border border-slate-100/50 p-5 rounded-2xl transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-                <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] mb-2">
-                  2) Add the emotional reason
-                </h3>
-                <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Why do they do this? Fear, guilt, trust issues, loyalty, pride.
-                  This is what makes the headcanon feel grounded instead of random.
-                </p>
-              </div>
-            </div>
-
-            {/* Step 3 */}
-            <div className="relative pl-8 pb-0 animate-fade-up">
-              <span className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-2xl bg-[var(--color-primary)] text-white font-black text-sm -ml-[21px] border-4 border-white shadow-xs select-none">
-                3
-              </span>
-              <div className="bg-slate-50/40 border border-slate-100/50 p-5 rounded-2xl transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-                <h3 className="text-base sm:text-lg font-bold text-[var(--color-text)] mb-2">
-                  3) Place it in a scenario
-                </h3>
-                <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Put the idea into a concrete moment where it can be shown through
-                  action. That is where your fanfiction or roleplay scene starts.
-                </p>
-              </div>
-            </div>
-
-          </div>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            Use cases: fanfiction, roleplay, and fandom writing
+            Where headcanons are used
           </h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            Headcanons are useful across multiple writing formats:
+            Headcanons are useful in many kinds of fandom writing:
           </p>
-          
-          <ul className="space-y-4 list-none pl-0 my-6">
-            <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/40 border border-slate-100/50 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-6 h-6 rounded-full bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] shrink-0 mt-0.5 select-none shadow-xs">
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-              </span>
-              <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                <strong className="text-[var(--color-text)] font-extrabold mr-1">Fanfiction planning:</strong> Build emotional continuity across chapters and avoid out-of-character scenes.
-              </span>
-            </li>
-            
-            <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/40 border border-slate-100/50 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-6 h-6 rounded-full bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] shrink-0 mt-0.5 select-none shadow-xs">
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-              </span>
-              <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                <strong className="text-[var(--color-text)] font-extrabold mr-1">Roleplay sessions:</strong> Create character hooks, dialogue tone, and conflict triggers for better interactions.
-              </span>
-            </li>
-
-            <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/40 border border-slate-100/50 transition-all duration-300 hover:bg-slate-50 hover:shadow-xs">
-              <span className="flex items-center justify-center w-6 h-6 rounded-full bg-indigo-50 border border-indigo-100 text-[var(--color-primary)] shrink-0 mt-0.5 select-none shadow-xs">
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-              </span>
-              <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                <strong className="text-[var(--color-text)] font-extrabold mr-1">Fandom writing practice:</strong> Turn short prompts into drabbles, dialogue exercises, and AU one-shots.
-              </span>
-            </li>
+          <ul className="list-disc list-inside space-y-2 text-[var(--color-text-muted)] leading-relaxed pl-2">
+            <li><strong className="text-[var(--color-text)]">Fanfiction planning:</strong> keep a character&apos;s behavior steady across chapters and avoid out-of-character scenes.</li>
+            <li><strong className="text-[var(--color-text)]">Roleplay:</strong> create character hooks, dialogue tone, and conflict triggers before a session.</li>
+            <li><strong className="text-[var(--color-text)]">Writing practice:</strong> turn one idea into a short scene or a dialogue exercise.</li>
           </ul>
-
-          {/* Premium Generator Resources Board */}
-          <div className="relative border-l-4 border-[var(--color-primary)] bg-slate-50 p-6 sm:p-8 rounded-r-3xl rounded-l-md shadow-xs my-8 transition-all duration-300 hover:bg-slate-100/50">
-            <div className="space-y-4">
-              <p className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed my-0">
-                If you need focused ideas, try the{" "}
-                <Link 
-                  href="/character-headcanon-generator/" 
-                  className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
-                >
-                  character headcanon generator
-                </Link>{" "}
-                for personality depth, the{" "}
-                <Link 
-                  href="/relationship-headcanon-generator/" 
-                  className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
-                >
-                  relationship headcanon generator
-                </Link>{" "}
-                for ship dynamics, and the{" "}
-                <Link 
-                  href="/scenario-headcanon-generator/" 
-                  className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
-                >
-                  scenario headcanon generator
-                </Link>{" "}
-                for plot-ready setups.
-              </p>
-            </div>
-          </div>
-
           <p className="text-[var(--color-text-muted)] leading-relaxed">
-            Need something quick? Use the{" "}
-            <Link 
-              href="/random-headcanon-generator/" 
+            If you need focused ideas, try the{" "}
+            <Link
+              href="/character-headcanon-generator/"
               className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
             >
-              random headcanon generator
+              character headcanon generator
             </Link>{" "}
-            to get instant prompts when you are stuck. For platonic character dynamics specifically, the{" "}
-            <Link href="/friendship-headcanon-generator/" className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]">friendship headcanon generator</Link>{" "}
-            generates loyalty moments and shared history between any two characters.
+            for personality depth. For two characters, use the{" "}
+            <Link
+              href="/relationship-headcanon-generator/"
+              className="underline decoration-indigo-300 hover:decoration-[var(--color-primary)] transition-all font-semibold text-[var(--color-primary)]"
+            >
+              relationship headcanon generator
+            </Link>{" "}
+            to see how they act together.
           </p>
         </section>
 
         <section className="space-y-4 mb-10">
           <h2 className="section__h2 mb-4">
-            Common mistakes to avoid
+            Sharing your headcanon: simple etiquette
           </h2>
-          
-          {/* Premium Mistakes Warning Board */}
-          <div className="p-6 sm:p-8 rounded-3xl border border-rose-100 bg-rose-50/20 my-6 space-y-4 animate-fade-up">
-            <span className="inline-flex items-center gap-1.5 text-rose-700 font-extrabold text-xs uppercase tracking-[1.5px] mb-2 select-none">
-              <svg className="w-4 h-4 text-rose-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-              </svg>
-              Common Traps to Skip
-            </span>
-            <ul className="space-y-4 list-none pl-0 my-0">
-              <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-rose-100/50 transition-all duration-300 hover:bg-rose-50/50">
-                <span className="flex items-center justify-center w-6 h-6 rounded-full bg-rose-50 text-rose-500 shrink-0 mt-0.5 select-none border border-rose-100 shadow-2xs">
-                  <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </span>
-                <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Making the idea too vague (for example: &quot;they are deep&quot;) without
-                  a scene-level behavior.
-                </span>
-              </li>
-              
-              <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-rose-100/50 transition-all duration-300 hover:bg-rose-50/50">
-                <span className="flex items-center justify-center w-6 h-6 rounded-full bg-rose-50 text-rose-500 shrink-0 mt-0.5 select-none border border-rose-100 shadow-2xs">
-                  <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </span>
-                <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Ignoring canon tone entirely unless your goal is a full AU rewrite.
-                </span>
-              </li>
-
-              <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-rose-100/50 transition-all duration-300 hover:bg-rose-50/50">
-                <span className="flex items-center justify-center w-6 h-6 rounded-full bg-rose-50 text-rose-500 shrink-0 mt-0.5 select-none border border-rose-100 shadow-2xs">
-                  <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </span>
-                <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Piling too many traits into one headcanon instead of focusing on
-                  one strong emotional thread.
-                </span>
-              </li>
-
-              <li className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-rose-100/50 transition-all duration-300 hover:bg-rose-50/50">
-                <span className="flex items-center justify-center w-6 h-6 rounded-full bg-rose-50 text-rose-500 shrink-0 mt-0.5 select-none border border-rose-100 shadow-2xs">
-                  <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </span>
-                <span className="text-[var(--color-text-muted)] text-sm sm:text-base leading-relaxed">
-                  Writing only concept notes but never testing the idea in dialogue
-                  or action.
-                </span>
-              </li>
-            </ul>
-          </div>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            In many fandom spaces, sharing is easy when you label your idea clearly. Say &quot;my headcanon is&quot; instead of presenting it as a canon fact. Tag your post with the right fandom and character names so the right fans can find it.
+          </p>
+          <p className="text-[var(--color-text-muted)] leading-relaxed">
+            Respect other fans&apos; headcanons, even when yours is different. Two opposite headcanons can both be personal readings, but neither is canon unless the official story confirms it. If someone shows you canon proof that your idea was jossed, you can update it, move it to an AU, or keep it as your personal version. Just do not claim canon says something it does not.
+          </p>
         </section>
 
         <section className="space-y-4 mb-10 border-t border-[var(--color-border)] pt-12 mt-16">
@@ -623,27 +501,34 @@ export default function WhatIsAHeadcanonPage() {
 
           <FaqAccordion items={faqs} />
         </section>
+
         {/* Related guides */}
         <section className="mt-12 pt-8 border-t border-[var(--color-border)]">
           <h2 className="section__h2 mb-6">Related guides</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <Link
-              href="/blog/headcanon-vs-canon/"
-              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
-            >
-              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">how headcanon differs from canon</p>
-            </Link>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link
               href="/blog/how-to-write-headcanons/"
               className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
             >
-              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">writing stronger headcanons</p>
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">How to Write Headcanons</p>
             </Link>
             <Link
-              href="/character-headcanon-generator/"
+              href="/blog/headcanon-vs-canon/"
               className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
             >
-              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">build one for a character</p>
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">Headcanon vs Canon vs Fanfiction Explained</p>
+            </Link>
+            <Link
+              href="/blog/headcanon-ideas/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">50 Headcanon Ideas for Any Character or Fandom</p>
+            </Link>
+            <Link
+              href="/blog/relationship-headcanons/"
+              className="group flex flex-col p-5 bg-white border border-[var(--color-border)] rounded-2xl transition-all duration-300 hover:border-[var(--color-border-med)] hover:shadow-md hover:-translate-y-1"
+            >
+              <p className="font-semibold text-sm text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition-colors">Relationship Headcanons</p>
             </Link>
           </div>
         </section>
