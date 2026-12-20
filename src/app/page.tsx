@@ -65,7 +65,7 @@ export default function HomePage() {
                     "name": "How does the Headcanon Generator work?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a specific vibe or 'tone' (like Angst or Fluff). The engine instantly synthesizes fully unique narrative prompts for you to use."
+                      "text": "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a tone (Soft, Dark, Chaotic, Emotional, or Funny). The engine instantly synthesizes fully unique narrative prompts for you to use."
                     }
                   },
                   {
@@ -220,7 +220,7 @@ export default function HomePage() {
             <div className="step">
               <div className="step__num" aria-hidden="true">2</div>
               <h3 className="step__title">Choose tone and context</h3>
-              <p className="step__desc">Pick a tone that matches your story: Soft, Dark, Chaotic, Romantic, or Fluffy. Add a fandom or setting if you want more focused results.</p>
+              <p className="step__desc">Pick a tone that matches your story: Soft, Dark, Chaotic, Emotional, or Funny. Add a fandom or setting if you want more focused results.</p>
             </div>
             <div className="step">
               <div className="step__num" aria-hidden="true">3</div>
@@ -262,7 +262,7 @@ export default function HomePage() {
             </div>
             <div className="usecase-item">
               <h3>Tone control</h3>
-              <p>Choose Soft, Dark, Chaotic, Romantic, or Fluffy to match the energy of your story before generating results.</p>
+              <p>Choose Soft, Dark, Chaotic, Emotional, or Funny to match the energy of your story before generating results.</p>
             </div>
             <div className="usecase-item">
               <h3>Name-woven output</h3>

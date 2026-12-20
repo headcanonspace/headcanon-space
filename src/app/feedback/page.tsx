@@ -42,7 +42,7 @@ export default function FeedbackPage() {
             When you submit this form, your feedback is sent by email to hello@headcanonspace.com. We read bug reports, feature requests, and general suggestions and use them to decide what to fix or build next.
           </p>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            We do not promise a reply or a reply time. If you want a reply, add your email address in the form. Please do not send passwords or sensitive personal information.
+            We do not promise a reply or a reply time. If you want a reply, add your email address in the form.
           </p>
         </section>
 
@@ -81,11 +81,11 @@ export default function FeedbackPage() {
           </h2>
           <ol className="list-decimal list-inside space-y-2 text-[15px] pl-2" style={{ color: "var(--color-ink-3)" }}>
             <li><strong style={{ color: "var(--color-text)" }}>Review:</strong> Feedback arrives by email. Bug reports checked first. Feature suggestions kept for future updates.</li>
-            <li><strong style={{ color: "var(--color-text)" }}>How long we keep it:</strong> Only while needed, then deleted.</li>
+            <li><strong style={{ color: "var(--color-text)" }}>How long we keep it:</strong> We keep feedback for up to 12 months, then delete it.</li>
             <li><strong style={{ color: "var(--color-text)" }}>Updates:</strong> Fix or new generator published on website.</li>
           </ol>
           <p className="leading-relaxed text-[15px]" style={{ color: "var(--color-ink-3)" }}>
-            Our tools are open to all ages and do not require an account. Feedback should not include a child&apos;s personal details. If you are a parent or guardian and believe a child has sent us personal information, contact{" "}
+            HeadcanonSpace is for a general audience and is not directed at children under 13. Tools do not require account. Feedback should not include a child&apos;s personal details. If you are a parent or guardian and believe a child has sent us personal information, contact{" "}
             <a href="mailto:hello@headcanonspace.com" className="underline hover:opacity-80">
               hello@headcanonspace.com
             </a>{" "}

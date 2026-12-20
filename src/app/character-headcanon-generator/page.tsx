@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PenLine, Users, User, Sparkles } from "lucide-react";
 import CharacterHeadcanonGenerator from "@/components/CharacterHeadcanonGenerator";
 import FaqAccordion from "@/components/FaqAccordion";
 
@@ -261,7 +262,9 @@ export default function CharacterHeadcanonGeneratorPage() {
           <div className="grid sm:grid-cols-2 gap-6 mb-8">
             <div className="premium-usecase-card">
               <div className="premium-usecase-card__header">
-                <span className="premium-usecase-card__icon">✍️</span>
+                <span className="premium-usecase-card__icon">
+                  <PenLine className="size-5" aria-hidden="true" />
+                </span>
                 <h3 className="premium-usecase-card__title">Fanfiction Writers</h3>
               </div>
               <blockquote className="premium-usecase-card__quote">
@@ -274,7 +277,9 @@ export default function CharacterHeadcanonGeneratorPage() {
 
             <div className="premium-usecase-card">
               <div className="premium-usecase-card__header">
-                <span className="premium-usecase-card__icon">🎭</span>
+                <span className="premium-usecase-card__icon">
+                  <Users className="size-5" aria-hidden="true" />
+                </span>
                 <h3 className="premium-usecase-card__title">Roleplayers</h3>
               </div>
               <blockquote className="premium-usecase-card__quote">
@@ -287,7 +292,9 @@ export default function CharacterHeadcanonGeneratorPage() {
 
             <div className="premium-usecase-card">
               <div className="premium-usecase-card__header">
-                <span className="premium-usecase-card__icon">👤</span>
+                <span className="premium-usecase-card__icon">
+                  <User className="size-5" aria-hidden="true" />
+                </span>
                 <h3 className="premium-usecase-card__title">OC Developers</h3>
               </div>
               <blockquote className="premium-usecase-card__quote">
@@ -300,7 +307,9 @@ export default function CharacterHeadcanonGeneratorPage() {
 
             <div className="premium-usecase-card">
               <div className="premium-usecase-card__header">
-                <span className="premium-usecase-card__icon">✨</span>
+                <span className="premium-usecase-card__icon">
+                  <Sparkles className="size-5" aria-hidden="true" />
+                </span>
                 <h3 className="premium-usecase-card__title">Anime and Fandom Fans</h3>
               </div>
               <blockquote className="premium-usecase-card__quote">

@@ -18,7 +18,7 @@ const defaultFaqs: FAQItem[] = [
   },
   {
     question: "How does the Headcanon Generator work?",
-    answer: "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a specific vibe or 'tone' (like Angst or Fluff). The engine instantly synthesizes fully unique narrative prompts for you to use."
+    answer: "Our tool uses advanced randomization combined with curated story tropes. You simply input a character's name, their fandom, and choose a tone (Soft, Dark, Chaotic, Emotional, or Funny). The engine instantly synthesizes fully unique narrative prompts for you to use."
   },
   {
     question: "Is this an AI headcanon generator?",
