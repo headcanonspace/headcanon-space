@@ -103,7 +103,7 @@ export default function PrivacyPolicyPage() {
         <section>
           <h2>Sale and sharing of personal information</h2>
           <p>
-            We do not sell personal information for money. Advertising cookies described above may be considered &quot;sharing&quot; for cross-context behavioural advertising under some US state privacy laws. You can opt out using the advertising links above and by declining cookies.
+            We do not sell personal information for money. Advertising cookies described above may be considered &quot;sharing&quot; for cross-context behavioural advertising under some US state privacy laws. You can opt out using the advertising links above.
           </p>
         </section>
 

@@ -6,18 +6,6 @@ import Link from "next/link";
 export default function CookieConsent() {
   const [isVisible, setIsVisible] = useState(false);
 
-  const loadAdSense = () => {
-    if (!document.getElementById("hc-adsense-script")) {
-      const adsScript = document.createElement("script");
-      adsScript.id = "hc-adsense-script";
-      adsScript.src =
-        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9911214835467438";
-      adsScript.async = true;
-      adsScript.crossOrigin = "anonymous";
-      document.head.appendChild(adsScript);
-    }
-  };
-
   const loadGa4 = () => {
     if (!document.getElementById("hc-ga-script")) {
       // 1. GA4 Script tag
@@ -43,8 +31,6 @@ export default function CookieConsent() {
   };
 
   useEffect(() => {
-    loadAdSense();
-
     const consent = localStorage.getItem("cookie_consent");
     if (!consent) {
       setIsVisible(true);

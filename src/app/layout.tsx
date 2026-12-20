@@ -63,6 +63,11 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9911214835467438"
+          crossOrigin="anonymous"
+        />
       </head>
 
       <body className={`${dmSans.variable} ${dmSerif.variable} min-h-screen flex flex-col`} style={{ fontFamily: "var(--font-sans)" }}>
