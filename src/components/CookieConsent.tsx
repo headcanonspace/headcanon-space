@@ -6,7 +6,19 @@ import Link from "next/link";
 export default function CookieConsent() {
   const [isVisible, setIsVisible] = useState(false);
 
-  const loadScripts = () => {
+  const loadAdSense = () => {
+    if (!document.getElementById("hc-adsense-script")) {
+      const adsScript = document.createElement("script");
+      adsScript.id = "hc-adsense-script";
+      adsScript.src =
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9911214835467438";
+      adsScript.async = true;
+      adsScript.crossOrigin = "anonymous";
+      document.head.appendChild(adsScript);
+    }
+  };
+
+  const loadGa4 = () => {
     if (!document.getElementById("hc-ga-script")) {
       // 1. GA4 Script tag
       const gaScript = document.createElement("script");
@@ -28,24 +40,16 @@ export default function CookieConsent() {
       `;
       document.head.appendChild(gaInitScript);
     }
-
-    if (!document.getElementById("hc-adsense-script")) {
-      // 3. AdSense script tag
-      const adsScript = document.createElement("script");
-      adsScript.id = "hc-adsense-script";
-      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
-      adsScript.async = true;
-      adsScript.crossOrigin = "anonymous";
-      document.head.appendChild(adsScript);
-    }
   };
 
   useEffect(() => {
+    loadAdSense();
+
     const consent = localStorage.getItem("cookie_consent");
     if (!consent) {
       setIsVisible(true);
     } else if (consent === "accepted") {
-      loadScripts();
+      loadGa4();
     }
 
     const handleOpenSettings = () => {
@@ -61,16 +65,16 @@ export default function CookieConsent() {
   const handleAccept = () => {
     localStorage.setItem("cookie_consent", "accepted");
     setIsVisible(false);
-    loadScripts();
+    loadGa4();
   };
 
   const handleDecline = () => {
-    const scriptsLoaded = Boolean(
-      document.getElementById("hc-ga-script") || document.getElementById("hc-adsense-script")
+    const gaLoaded = Boolean(
+      document.getElementById("hc-ga-script") || document.getElementById("hc-ga-init")
     );
     localStorage.setItem("cookie_consent", "declined");
     setIsVisible(false);
-    if (scriptsLoaded) {
+    if (gaLoaded) {
       window.location.reload();
     }
   };
@@ -113,7 +117,7 @@ export default function CookieConsent() {
       `}</style>
       
       <p style={{ margin: "0 0 16px 0", fontSize: "14px", lineHeight: "1.6", color: "rgba(255, 255, 255, 0.9)" }}>
-        We use cookies for analytics and ads to keep this tool free. You can accept or decline. Learn more in our{" "}
+        We use cookies for analytics to understand site usage. You can accept or decline analytics cookies. Advertising consent is handled separately where required. Learn more in our{" "}
         <Link href="/privacy-policy/">Privacy Policy</Link>.
       </p>
       

@@ -48,6 +48,7 @@ export const metadata: Metadata = {
     google: "KGPWNRciCiabEXW-jn-HLECz6mOaZcjLA8OcNugXziw",
     other: {
       "p:domain_verify": "5f1da198f4a7bcd237fb79b58d14891d",
+      "google-adsense-account": "ca-pub-9911214835467438",
     },
   },
 };
@@ -139,10 +140,16 @@ export default function RootLayout({
                     <Link href="/privacy-policy/" className="text-sm hover:text-white transition-colors">Privacy Policy</Link>
                   </li>
                   <li>
-                    <CookieSettingsButton />
+                    <Link href="/terms-of-service/" className="text-sm hover:text-white transition-colors">Terms of Service</Link>
                   </li>
                   <li>
-                    <Link href="/terms-of-service/" className="text-sm hover:text-white transition-colors">Terms of Service</Link>
+                    <Link href="/disclaimer/" className="text-sm hover:text-white transition-colors">Disclaimer</Link>
+                  </li>
+                  <li>
+                    <Link href="/dmca/" className="text-sm hover:text-white transition-colors">DMCA / Copyright Policy</Link>
+                  </li>
+                  <li>
+                    <CookieSettingsButton />
                   </li>
                 </ul>
               </div>

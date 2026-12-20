@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
         <section>
           <h2>Cookies, analytics, and advertising</h2>
           <p>
-            We use a cookie banner to record your choice. Analytics and advertising scripts do not load before you choose, and do not load if you decline. If you accept, the following services load. Where consent is required by law, our legal basis for analytics and advertising cookies is your consent. We process feedback to respond to your request, and server logs for site operation and security.
+            We use a cookie banner to record your analytics choice. Google Analytics 4 does not load before you choose, and does not load if you decline. Google AdSense code is present on the site, and for visitors in the European Economic Area, the United Kingdom, and Switzerland, personalised advertising is served only where consent is obtained through a Google-certified consent management platform integrated with the IAB Transparency and Consent Framework. Where consent is required by law, our legal basis for analytics and advertising cookies is your consent. We process feedback to respond to your request, and server logs for site operation and security.
           </p>
           <p className="mt-4">
             <strong>Google Analytics.</strong> We use Google Analytics 4 to measure site use. Google Analytics uses cookies and similar identifiers and may collect pages visited, device and browser type, IP address, and approximate location derived from your IP address. Google processes this information under its{" "}
