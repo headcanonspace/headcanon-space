@@ -1,5 +1,10 @@
 RewriteEngine On
 
+# Redirect www/http to https non-www, preserve path and query
+RewriteCond %{HTTP_HOST} ^www\.headcanonspace\.com$ [NC,OR]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://headcanonspace.com/$1 [R=301,L,QSA]
+
 # Redirect old /headcanon-generator path to homepage
 Redirect 301 /headcanon-generator /
 Redirect 301 /headcanon-generator/ /
