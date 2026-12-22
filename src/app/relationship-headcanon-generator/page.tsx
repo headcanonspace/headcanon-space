@@ -12,7 +12,29 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Relationship Headcanon Generator — Ship Dynamics & Bonds (Free)",
     description: "Free relationship headcanon generator for ships, rivals, and character pairs. Explore dynamics, unspoken tension, and bond moments for any fandom instantly. No signup.",
-    url: "/relationship-headcanon-generator/",
+    url: "https://headcanonspace.com/relationship-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Relationship Headcanon Generator — Ship Dynamics & Bonds (Free)",
+    description: "Free relationship headcanon generator for ships, rivals, and character pairs. Explore dynamics, unspoken tension, and bond moments for any fandom instantly. No signup.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -63,13 +85,24 @@ export default function RelationshipHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "Relationship Headcanon Generator",
-            "url": "https://headcanonspace.com/relationship-headcanon-generator/",
-            "applicationCategory": "UtilitiesApplication",
-            "operatingSystem": "Web",
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "description": "Generate relationship-based headcanons instantly."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "Relationship Headcanon Generator",
+                "url": "https://headcanonspace.com/relationship-headcanon-generator/",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Web",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "description": "Generate relationship-based headcanons instantly."
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://headcanonspace.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Relationship Headcanon Generator", "item": "https://headcanonspace.com/relationship-headcanon-generator/" }
+                ]
+              }
+            ]
           })
         }}
       />
@@ -79,48 +112,14 @@ export default function RelationshipHeadcanonGeneratorPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is a relationship headcanon generator?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A relationship headcanon generator is a tool that creates personal interpretations of how two fictional characters interact, relate, and behave with each other: beyond what canon officially shows."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I use this for friendships, not just romance?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Enter any two characters, friends, rivals, siblings, or a romantic pair. The relationship headcanon generator works for any type of relationship dynamic, not just romantic ships."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How do I get better results?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Use both characters' names and pick the tone that matches your story. Soft for tender moments, Dark for angst, Chaotic for unpredictable dynamics. This works whether you need a ship headcanon generator result or a platonic dynamic."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is this the same as a two person headcanon generator?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, any tool that generates headcanons for a pair of characters is a two person headcanon generator. Enter two names, pick a tone, and get results focused on the dynamic between them specifically."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I generate multiple headcanons at once?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Click Generate again to get a new set of ideas. Each click gives a fresh mix from the curated template pool, with no limits on how many you can create. Results can repeat over time."
-                }
+            "mainEntity": relationshipFaqs.map((faq) => ({
+              "@type": "Question",
+              "name": faq.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer
               }
-            ]
+            }))
           })
         }}
       />

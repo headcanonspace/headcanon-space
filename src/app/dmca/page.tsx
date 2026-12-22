@@ -3,10 +3,36 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "DMCA / Copyright Policy | HeadcanonSpace",
-  description:
-    "HeadcanonSpace copyright policy: how to send a copyright notice or counter-notice about content on headcanonspace.com, and what information to include.",
+  description: "HeadcanonSpace copyright policy: how to send a copyright notice or counter-notice about content on headcanonspace.com, and what information to include.",
   alternates: {
     canonical: "https://headcanonspace.com/dmca/",
+  },
+  openGraph: {
+    title: "DMCA / Copyright Policy | HeadcanonSpace",
+    description: "HeadcanonSpace copyright policy: how to send a copyright notice or counter-notice about content on headcanonspace.com, and what information to include.",
+    url: "https://headcanonspace.com/dmca/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "DMCA / Copyright Policy | HeadcanonSpace",
+    description: "HeadcanonSpace copyright policy: how to send a copyright notice or counter-notice about content on headcanonspace.com, and what information to include.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

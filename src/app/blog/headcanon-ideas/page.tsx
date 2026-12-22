@@ -10,28 +10,83 @@ export const metadata: Metadata = {
   openGraph: {
     title: "50 Headcanon Ideas for Any Character or Fandom",
     description: "50 creative headcanon ideas for characters, relationships, and scenarios. Use as writing prompts for fanfiction, roleplay, or OC development.",
-    url: "/blog/headcanon-ideas/",
+    url: "https://headcanonspace.com/blog/headcanon-ideas/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "article",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "50 Headcanon Ideas for Any Character or Fandom",
+    description: "50 creative headcanon ideas for characters, relationships, and scenarios. Use as writing prompts for fanfiction, roleplay, or OC development.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
 export default function HeadcanonIdeasPage() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "50 Headcanon Ideas for Any Character or Fandom",
-    "author": {
-      "@type": "Organization",
-      "name": "HeadcanonSpace Team"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "HeadcanonSpace",
-      "url": "https://headcanonspace.com"
-    },
-    "datePublished": "2026-05-29",
-    "dateModified": "2026-05-29",
-    "url": "https://headcanonspace.com/blog/headcanon-ideas/",
-    "description": "50 creative headcanon ideas for characters, relationships, and scenarios across any fandom."
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://headcanonspace.com/blog/headcanon-ideas/#article",
+        headline: "50 Headcanon Ideas for Any Character or Fandom",
+        description:
+          "50 creative headcanon ideas for characters, relationships, and scenarios across any fandom.",
+        author: {
+          "@type": "Organization",
+          name: "HeadcanonSpace Team",
+          url: "https://headcanonspace.com/about/",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "HeadcanonSpace",
+        },
+        datePublished: "2026-05-29",
+        dateModified: "2026-05-29",
+        mainEntityOfPage: "https://headcanonspace.com/blog/headcanon-ideas/",
+        url: "https://headcanonspace.com/blog/headcanon-ideas/",
+        image: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        inLanguage: "en",
+        articleSection: "Writing Prompts",
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://headcanonspace.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Blog Guides",
+            item: "https://headcanonspace.com/blog/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "50 Headcanon Ideas for Any Character or Fandom",
+            item: "https://headcanonspace.com/blog/headcanon-ideas/",
+          },
+        ],
+      },
+    ],
   };
 
   return (

@@ -12,6 +12,11 @@ Redirect 301 /headcanon-generator/ /
 # Redirect legacy what-is page to blog guide
 RedirectMatch 301 ^/what-is-a-headcanon/?$ https://headcanonspace.com/blog/what-is-a-headcanon/
 
+# Redirect legacy generator aliases
+RedirectMatch 301 ^/headcanon-generator-ai/?$ https://headcanonspace.com/
+RedirectMatch 301 ^/headcanon-generator-free/?$ https://headcanonspace.com/
+RedirectMatch 301 ^/ship-headcanon-generator/?$ https://headcanonspace.com/relationship-headcanon-generator/
+
 # Handle SPA-style routing for trailing slash structure
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

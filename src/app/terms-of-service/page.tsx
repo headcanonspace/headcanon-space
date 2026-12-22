@@ -3,9 +3,36 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Terms of Service | HeadcanonSpace",
-  description: "Terms of Service for HeadcanonSpace.",
+  description: "Read the HeadcanonSpace terms for using our free headcanon generators and guides, including user content, acceptable use, and site limits.",
   alternates: {
     canonical: "https://headcanonspace.com/terms-of-service/",
+  },
+  openGraph: {
+    title: "Terms of Service | HeadcanonSpace",
+    description: "Read the HeadcanonSpace terms for using our free headcanon generators and guides, including user content, acceptable use, and site limits.",
+    url: "https://headcanonspace.com/terms-of-service/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms of Service | HeadcanonSpace",
+    description: "Read the HeadcanonSpace terms for using our free headcanon generators and guides, including user content, acceptable use, and site limits.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

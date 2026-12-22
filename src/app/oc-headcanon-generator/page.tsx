@@ -5,11 +5,57 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "OC Headcanon Generator — Free Original Character Traits & Ideas",
-  description: "Free OC headcanon generator — create unique personality traits, habits, and backstory details for your original characters instantly. Perfect for writers and world-builders. No signup.",
+  description: "Build original character headcanons with questions for personality, habits, fears, and relationships. Turn a rough OC idea into clear story details.",
   alternates: {
     canonical: "https://headcanonspace.com/oc-headcanon-generator/",
   },
+  openGraph: {
+    title: "OC Headcanon Generator — Free Original Character Traits & Ideas",
+    description: "Build original character headcanons with questions for personality, habits, fears, and relationships. Turn a rough OC idea into clear story details.",
+    url: "https://headcanonspace.com/oc-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "OC Headcanon Generator — Free Original Character Traits & Ideas",
+    description: "Build original character headcanons with questions for personality, habits, fears, and relationships. Turn a rough OC idea into clear story details.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
 };
+
+const ocFaqs = [
+  {
+    question: "What is an OC headcanon generator?",
+    answer: "An OC headcanon generator is a tool that creates personality traits, habits, and backstory ideas for original characters. It gives you a specific starting point instead of a blank page."
+  },
+  {
+    question: "How is this different from a character headcanon generator?",
+    answer: "A character headcanon generator works for both canon and original characters. This tool is framed specifically for OC development - the results are designed as starting points you adapt, not finished facts about an existing character."
+  },
+  {
+    question: "Can I use this for any type of OC?",
+    answer: "Yes. Fantasy OCs, sci-fi OCs, modern setting OCs, fandom insert characters - enter any name and use the results as a starting point. Adapt what fits, discard what does not."
+  },
+  {
+    question: "Is this tool free?",
+    answer: "Yes. Completely free, no signup required, no generation limits. Everything runs in your browser - nothing you type is saved anywhere."
+  }
+];
 
 export default function OCHeadcanonGeneratorPage() {
   return (
@@ -19,17 +65,28 @@ export default function OCHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "OC Headcanon Generator",
-            "url": "https://headcanonspace.com/oc-headcanon-generator/",
-            "applicationCategory": "UtilitiesApplication",
-            "operatingSystem": "Web",
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD"
-            },
-            "description": "Free OC headcanon generator that creates unique personality traits, habits, and backstory ideas for original characters instantly."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "OC Headcanon Generator",
+                "url": "https://headcanonspace.com/oc-headcanon-generator/",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Web",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "description": "Free OC headcanon generator that creates unique personality traits, habits, and backstory ideas for original characters instantly."
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://headcanonspace.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "OC Headcanon Generator", "item": "https://headcanonspace.com/oc-headcanon-generator/" }
+                ]
+              }
+            ]
           })
         }}
       />
@@ -39,40 +96,14 @@ export default function OCHeadcanonGeneratorPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is an OC headcanon generator?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "An OC headcanon generator is a tool that creates personality traits, habits, and backstory ideas for original characters. It gives you a specific starting point instead of a blank page."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How is this different from a character headcanon generator?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A character headcanon generator works for both canon and original characters. This tool is framed specifically for OC development - the results are designed as starting points you adapt, not finished facts about an existing character."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I use this for any type of OC?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Fantasy OCs, sci-fi OCs, modern setting OCs, fandom insert characters - enter any name and use the results as a starting point. Adapt what fits, discard what does not."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is this tool free?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Completely free, no signup required, no generation limits. Everything runs in your browser - nothing you type is saved anywhere."
-                }
+            "mainEntity": ocFaqs.map((faq) => ({
+              "@type": "Question",
+              "name": faq.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer
               }
-            ]
+            }))
           })
         }}
       />
@@ -237,24 +268,7 @@ export default function OCHeadcanonGeneratorPage() {
               Find answers to common questions about our headcanon oc generator below.
             </p>
           </div>
-          <FaqAccordion items={[
-            {
-              question: "What is an OC headcanon generator?",
-              answer: "An OC headcanon generator is a tool that creates personality traits, habits, and backstory ideas for original characters. It gives you a specific starting point instead of a blank page."
-            },
-            {
-              question: "How is this different from a character headcanon generator?",
-              answer: "A character headcanon generator works for both canon and original characters. This tool is framed specifically for OC development - the results are designed as starting points you adapt, not finished facts about an existing character."
-            },
-            {
-              question: "Can I use this for any type of OC?",
-              answer: "Yes. Fantasy OCs, sci-fi OCs, modern setting OCs, fandom insert characters - enter any name and use the results as a starting point. Adapt what fits, discard what does not."
-            },
-            {
-              question: "Is this tool free?",
-              answer: "Yes. Completely free, no signup required, no generation limits. Everything runs in your browser - nothing you type is saved anywhere."
-            }
-          ]} />
+          <FaqAccordion items={ocFaqs} />
         </div>
       </section>
 

@@ -4,82 +4,40 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "How to Write Headcanons: A Step-by-Step Guide",
-  description:
-    "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
+  description: "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
   alternates: {
     canonical: "https://headcanonspace.com/blog/how-to-write-headcanons/",
   },
   openGraph: {
     title: "How to Write Headcanons: A Step-by-Step Guide",
-    description:
-      "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
-    url: "/blog/how-to-write-headcanons/",
+    description: "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
+    url: "https://headcanonspace.com/blog/how-to-write-headcanons/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "article",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How to Write Headcanons: A Step-by-Step Guide",
+    description: "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
 export default function HowToWriteHeadcanonsPage() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "@id": "https://headcanonspace.com/blog/how-to-write-headcanons/#article",
-        headline: "How to Write Headcanons: A Step-by-Step Guide",
-        description:
-          "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
-        author: {
-          "@type": "Person",
-          name: "HeadcanonSpace Team",
-        },
-        publisher: {
-          "@type": "Organization",
-          name: "HeadcanonSpace",
-        },
-        datePublished: "2026-05-25",
-        mainEntityOfPage:
-          "https://headcanonspace.com/blog/how-to-write-headcanons/",
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://headcanonspace.com/blog/how-to-write-headcanons/#faq",
-        mainEntity: [
-          {
-            "@type": "Question",
-            name: "What makes a headcanon feel believable?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "A believable headcanon combines a specific behavior with a clear emotional reason. It must also match the general tone of the original canon. When you connect these elements, the habit feels completely natural to your readers. You should always ensure that the behavior makes sense for that specific character.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Can headcanons contradict canon?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yes, you can contradict canon, especially when you write Alternate Universe stories. However, the best headcanons build upon existing facts. If you ignore the source material completely, the character might feel like a different person. You should keep some core canon traits to keep the character recognizable.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "How long should a headcanon be?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Keep your headcanon short and focused. You should present only one main idea in a single paragraph. Always test your concept in one specific, brief scene before you write a longer story. This helps you avoid wasting time on ideas that do not work.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "What's the difference between a headcanon and a theory?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "A headcanon is your personal interpretation of a character's habits or feelings. A theory is a prediction about future plot events based on canon evidence. One explains a character's personality, while the other predicts the actual story progression. Writers use both tools to explore their favorite fictional worlds.",
-            },
-          },
-        ],
-      },
-    ],
-  };
-
   const faqs = [
     {
       question: "What makes a headcanon feel believable?",
@@ -102,6 +60,71 @@ export default function HowToWriteHeadcanonsPage() {
         "A headcanon is your personal interpretation of a character's habits or feelings. A theory is a prediction about future plot events based on canon evidence. One explains a character's personality, while the other predicts the actual story progression. Writers use both tools to explore their favorite fictional worlds.",
     },
   ];
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://headcanonspace.com/blog/how-to-write-headcanons/#article",
+        headline: "How to Write Headcanons: A Step-by-Step Guide",
+        description:
+          "Learn how to write headcanons that feel real and specific. This step-by-step guide covers behavior, emotion, and scenario, with examples for fanfiction and roleplay.",
+        author: {
+          "@type": "Organization",
+          name: "HeadcanonSpace Team",
+          url: "https://headcanonspace.com/about/",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "HeadcanonSpace",
+        },
+        datePublished: "2026-05-25",
+        dateModified: "2026-05-25",
+        mainEntityOfPage:
+          "https://headcanonspace.com/blog/how-to-write-headcanons/",
+        url: "https://headcanonspace.com/blog/how-to-write-headcanons/",
+        image: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        inLanguage: "en",
+        articleSection: "Writing Guides",
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://headcanonspace.com/blog/how-to-write-headcanons/#faq",
+        mainEntity: faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://headcanonspace.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Blog Guides",
+            item: "https://headcanonspace.com/blog/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "How to Write Headcanons: A Step-by-Step Guide",
+            item: "https://headcanonspace.com/blog/how-to-write-headcanons/",
+          },
+        ],
+      },
+    ],
+  };
 
   return (
     <>

@@ -6,6 +6,33 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://headcanonspace.com/about/",
   },
+  openGraph: {
+    title: "About HeadcanonSpace — Free Character Headcanon Generator",
+    description: "Learn about HeadcanonSpace — a free character headcanon generator built for fanfiction writers, roleplayers, and fandom creators. No signup, no paywalls, any fandom.",
+    url: "https://headcanonspace.com/about/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About HeadcanonSpace — Free Character Headcanon Generator",
+    description: "Learn about HeadcanonSpace — a free character headcanon generator built for fanfiction writers, roleplayers, and fandom creators. No signup, no paywalls, any fandom.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
 };
 
 export default function AboutPage() {

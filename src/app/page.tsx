@@ -7,12 +7,35 @@ import FaqAccordion from "@/components/FaqAccordion";
 export const metadata: Metadata = {
   title: "Character Headcanon Generator - Free Tool for Any Fandom",
   description: "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom. Generate instantly.",
+  alternates: {
+    canonical: "https://headcanonspace.com/",
+  },
   openGraph: {
     title: "Character Headcanon Generator - Free Tool for Any Fandom",
     description: "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom. Generate instantly.",
+    url: "https://headcanonspace.com/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
-  alternates: {
-    canonical: "https://headcanonspace.com/",
+  twitter: {
+    card: "summary_large_image",
+    title: "Character Headcanon Generator - Free Tool for Any Fandom",
+    description: "Free character headcanon generator for OCs, ships, and canon characters. No signup, no limits. Works for anime, Marvel, fantasy, and every fandom. Generate instantly.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

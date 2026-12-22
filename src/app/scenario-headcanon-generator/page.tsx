@@ -12,7 +12,29 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Scenario Headcanon Generator — Free Story Settings & AU Ideas",
     description: "Free scenario headcanon generator. Drop characters into any setting — coffee shop AU, school, war, modern — and get story moments and dramatic scenes instantly. No signup.",
-    url: "/scenario-headcanon-generator/",
+    url: "https://headcanonspace.com/scenario-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Scenario Headcanon Generator — Free Story Settings & AU Ideas",
+    description: "Free scenario headcanon generator. Drop characters into any setting — coffee shop AU, school, war, modern — and get story moments and dramatic scenes instantly. No signup.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -74,13 +96,24 @@ export default function ScenarioHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "Scenario Headcanon Generator",
-            "url": "https://headcanonspace.com/scenario-headcanon-generator/",
-            "applicationCategory": "UtilitiesApplication",
-            "operatingSystem": "Web",
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "description": "Generate scenario-based headcanons instantly. Perfect for storytelling and roleplay."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "Scenario Headcanon Generator",
+                "url": "https://headcanonspace.com/scenario-headcanon-generator/",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Web",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "description": "Generate scenario-based headcanons instantly. Perfect for storytelling and roleplay."
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://headcanonspace.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Scenario Headcanon Generator", "item": "https://headcanonspace.com/scenario-headcanon-generator/" }
+                ]
+              }
+            ]
           })
         }}
       />

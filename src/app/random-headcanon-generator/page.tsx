@@ -10,9 +10,31 @@ export const metadata: Metadata = {
     canonical: "https://headcanonspace.com/random-headcanon-generator/",
   },
   openGraph: {
-    title: "Random Headcanon Generator",
+    title: "Random Headcanon Generator (Instant & Free)",
     description: "Free random headcanon generator - get instant character quirks, relationship moments, and story ideas with one click. No input needed. Unlimited generations.",
-    url: "/random-headcanon-generator/",
+    url: "https://headcanonspace.com/random-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Random Headcanon Generator (Instant & Free)",
+    description: "Free random headcanon generator - get instant character quirks, relationship moments, and story ideas with one click. No input needed. Unlimited generations.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -47,13 +69,24 @@ export default function RandomHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "Random Headcanon Generator",
-            "url": "https://headcanonspace.com/random-headcanon-generator/",
-            "applicationCategory": "UtilitiesApplication",
-            "operatingSystem": "Web",
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "description": "Generate random headcanons instantly with this free tool."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "Random Headcanon Generator",
+                "url": "https://headcanonspace.com/random-headcanon-generator/",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Web",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "description": "Generate random headcanons instantly with this free tool."
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://headcanonspace.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Random Headcanon Generator", "item": "https://headcanonspace.com/random-headcanon-generator/" }
+                ]
+              }
+            ]
           })
         }}
       />
@@ -64,48 +97,14 @@ export default function RandomHeadcanonGeneratorPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is this generator?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A random headcanon generator is a tool that creates character ideas, quirks, and scenarios instantly - without needing any input. Each result comes from a curated pool of creative writing templates."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Are the results truly random?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Each click pulls from a large pool of curated headcanon templates and applies tone and detail variations for a fresh mix each click. Results can repeat over time because the templates come from a curated pool."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I use these for any fandom?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. These prompts work for any character in any fandom - fantasy, anime, Marvel, original fiction, and more. You do not need fandom-specific setup."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What if I don't like the result?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Click Generate Again. There are no limits on how many times you can generate. Each click produces a completely new result."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How is this different from an AI chatbot?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "This tool uses curated creative writing templates rather than open-ended AI. These templates deliver focused, immediately usable results - not generic text that could describe anyone."
-                }
+            "mainEntity": randomFaqs.map((faq) => ({
+              "@type": "Question",
+              "name": faq.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer
               }
-            ]
+            }))
           })
         }}
       />

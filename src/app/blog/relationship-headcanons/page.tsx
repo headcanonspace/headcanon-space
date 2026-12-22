@@ -4,29 +4,37 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "Relationship Headcanons: A Guide for Writers and Roleplayers",
-  description:
-    "Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.",
+  description: "Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.",
   alternates: {
     canonical: "https://headcanonspace.com/blog/relationship-headcanons/",
   },
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  headline: "Relationship Headcanons: A Guide for Writers and Roleplayers",
-  author: {
-    "@type": "Organization",
-    name: "HeadcanonSpace Team",
+  openGraph: {
+    title: "Relationship Headcanons: A Guide for Writers and Roleplayers",
+    description: "Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.",
+    url: "https://headcanonspace.com/blog/relationship-headcanons/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "article",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
-  publisher: {
-    "@type": "Organization",
-    name: "HeadcanonSpace",
-    url: "https://headcanonspace.com",
+  twitter: {
+    card: "summary_large_image",
+    title: "Relationship Headcanons: A Guide for Writers and Roleplayers",
+    description: "Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
-  datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
-  url: "https://headcanonspace.com/blog/relationship-headcanons/",
 };
 
 export default function RelationshipHeadcanonsPage() {
@@ -47,6 +55,71 @@ export default function RelationshipHeadcanonsPage() {
         "As many as feel true. There is no limit. Some writers build hundreds for a single pairing over time, each one adding a specific detail to a larger picture of who these two people are together.",
     },
   ];
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://headcanonspace.com/blog/relationship-headcanons/#article",
+        headline: "Relationship Headcanons: A Guide for Writers and Roleplayers",
+        description:
+          "Everything you need to know about relationship headcanons: what they are, how to write them, and examples for ships, friendships, and rivalries.",
+        author: {
+          "@type": "Organization",
+          name: "HeadcanonSpace Team",
+          url: "https://headcanonspace.com/about/",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "HeadcanonSpace",
+        },
+        datePublished: "2026-06-01",
+        dateModified: "2026-06-01",
+        mainEntityOfPage:
+          "https://headcanonspace.com/blog/relationship-headcanons/",
+        url: "https://headcanonspace.com/blog/relationship-headcanons/",
+        image: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        inLanguage: "en",
+        articleSection: "Writing Guides",
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://headcanonspace.com/blog/relationship-headcanons/#faq",
+        mainEntity: faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://headcanonspace.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Blog Guides",
+            item: "https://headcanonspace.com/blog/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Relationship Headcanons: A Guide for Writers and Roleplayers",
+            item: "https://headcanonspace.com/blog/relationship-headcanons/",
+          },
+        ],
+      },
+    ],
+  };
 
   return (
     <>

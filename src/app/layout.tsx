@@ -34,15 +34,29 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Character Headcanon Generator — Free, Instant & Any Fandom",
     description: "Free character headcanon generator for fanfiction writers, roleplayers, and fandom fans. Build backstories, quirks, and relationships for any character instantly. No signup.",
-    url: "https://headcanonspace.com",
+    url: "https://headcanonspace.com/",
     siteName: "HeadcanonSpace",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Character Headcanon Generator — Free & Instant",
     description: "Free character headcanon generator for fanfiction writers and fandom fans. Build backstories and quirks for any character instantly.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
   verification: {
     google: "KGPWNRciCiabEXW-jn-HLECz6mOaZcjLA8OcNugXziw",

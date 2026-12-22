@@ -4,9 +4,36 @@ import FeedbackForm from "@/components/FeedbackForm";
 
 export const metadata: Metadata = {
   title: "Feedback | HeadcanonSpace",
-  description: "Send bug reports, feature ideas, and general feedback to the HeadcanonSpace Team.",
+  description: "Send feedback about HeadcanonSpace generators and guides. Tell us what worked, what broke, and what headcanon tools you want next.",
   alternates: {
     canonical: "https://headcanonspace.com/feedback/",
+  },
+  openGraph: {
+    title: "Feedback | HeadcanonSpace",
+    description: "Send feedback about HeadcanonSpace generators and guides. Tell us what worked, what broke, and what headcanon tools you want next.",
+    url: "https://headcanonspace.com/feedback/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Feedback | HeadcanonSpace",
+    description: "Send feedback about HeadcanonSpace generators and guides. Tell us what worked, what broke, and what headcanon tools you want next.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

@@ -112,10 +112,10 @@ export default function BlogListing() {
           className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight text-[var(--color-text)] mb-5 animate-fade-up animate-delay-1"
           style={{ fontFamily: "var(--font-serif)" }}
         >
-          Blog
+          Headcanon Writing Guides
         </h1>
         <p className="text-lg leading-relaxed text-[var(--color-text-muted)] animate-fade-up animate-delay-2">
-          Explore our expert tutorials, articles, and step-by-step guides to write deeply specific and believable character habits, ship dynamics, and creative scenarios.
+          HeadcanonSpace guides help you write stronger character, relationship, friendship, sibling, and original character headcanons. Start with the basics, then use the free generators to turn one small idea into a scene, story detail, or roleplay prompt.
         </p>
       </header>
 

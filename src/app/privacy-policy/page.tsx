@@ -6,6 +6,33 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://headcanonspace.com/privacy-policy/",
   },
+  openGraph: {
+    title: "Privacy Policy | HeadcanonSpace",
+    description: "How HeadcanonSpace handles cookies, analytics, advertising, saved results, and feedback information.",
+    url: "https://headcanonspace.com/privacy-policy/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | HeadcanonSpace",
+    description: "How HeadcanonSpace handles cookies, analytics, advertising, saved results, and feedback information.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
 };
 
 export default function PrivacyPolicyPage() {

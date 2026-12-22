@@ -3,10 +3,36 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Disclaimer | HeadcanonSpace",
-  description:
-    "HeadcanonSpace disclaimer: generator results are fan-made, not official canon. We are not affiliated with any franchise. See how to raise copyright concerns.",
+  description: "HeadcanonSpace disclaimer: generator results are fan-made, not official canon. We are not affiliated with any franchise. See how to raise copyright concerns.",
   alternates: {
     canonical: "https://headcanonspace.com/disclaimer/",
+  },
+  openGraph: {
+    title: "Disclaimer | HeadcanonSpace",
+    description: "HeadcanonSpace disclaimer: generator results are fan-made, not official canon. We are not affiliated with any franchise. See how to raise copyright concerns.",
+    url: "https://headcanonspace.com/disclaimer/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Disclaimer | HeadcanonSpace",
+    description: "HeadcanonSpace disclaimer: generator results are fan-made, not official canon. We are not affiliated with any franchise. See how to raise copyright concerns.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

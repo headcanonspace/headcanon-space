@@ -3,9 +3,36 @@ import { Mail } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact | HeadcanonSpace",
-  description: "Get in touch with us for any questions, suggestions, or feedback.",
+  description: "Contact HeadcanonSpace for feedback, corrections, copyright questions, or site help. Email hello@headcanonspace.com or use the contact form.",
   alternates: {
     canonical: "https://headcanonspace.com/contact/",
+  },
+  openGraph: {
+    title: "Contact | HeadcanonSpace",
+    description: "Contact HeadcanonSpace for feedback, corrections, copyright questions, or site help. Email hello@headcanonspace.com or use the contact form.",
+    url: "https://headcanonspace.com/contact/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact | HeadcanonSpace",
+    description: "Contact HeadcanonSpace for feedback, corrections, copyright questions, or site help. Email hello@headcanonspace.com or use the contact form.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 

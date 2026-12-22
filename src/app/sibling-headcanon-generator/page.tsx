@@ -5,12 +5,57 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "Sibling Headcanon Generator (Free & Instant)",
-  description:
-    "Explore sibling dynamics, shared history, and family tension between any two characters. Free tool, no signup, works for any fandom - results in seconds.",
+  description: "Explore sibling dynamics, shared history, and family tension between any two characters. Free tool, no signup, works for any fandom - results in seconds.",
   alternates: {
     canonical: "https://headcanonspace.com/sibling-headcanon-generator/",
   },
+  openGraph: {
+    title: "Sibling Headcanon Generator (Free & Instant)",
+    description: "Explore sibling dynamics, shared history, and family tension between any two characters. Free tool, no signup, works for any fandom - results in seconds.",
+    url: "https://headcanonspace.com/sibling-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sibling Headcanon Generator (Free & Instant)",
+    description: "Explore sibling dynamics, shared history, and family tension between any two characters. Free tool, no signup, works for any fandom - results in seconds.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
 };
+
+const siblingFaqs = [
+            {
+              question: "What kind of sibling dynamics does this tool generate?",
+              answer: "The tool generates headcanons for any sibling dynamic: protective bonds, rival siblings, estranged pairs, found family relationships, and childhood habits that carried into adulthood."
+            },
+            {
+              question: "Can I use this for found family dynamics?",
+              answer: "Yes. Found family siblings work exactly the same way. The bond formed through time and crisis rather than biology, so enter any two names and the tool generates dynamics specific to that pair."
+            },
+            {
+              question: "Does this work for canon sibling pairs?",
+              answer: "Yes. Enter any canon sibling pair from any fandom, like anime, Marvel, fantasy, or games, and get headcanon ideas that extend what canon already established between them."
+            },
+            {
+              question: "Is this tool free?",
+              answer: "Yes. Completely free, no signup required, no generation limits. Everything runs in your browser, meaning nothing you type is saved anywhere."
+            }
+          ];
 
 export default function SiblingHeadcanonGeneratorPage() {
   return (
@@ -20,17 +65,28 @@ export default function SiblingHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            name: "Sibling Headcanon Generator",
-            url: "https://headcanonspace.com/sibling-headcanon-generator/",
-            applicationCategory: "UtilitiesApplication",
-            operatingSystem: "Web",
-            offers: {
-              "@type": "Offer",
-              price: "0",
-              priceCurrency: "USD"
-            },
-            description: "Free tool for generating sibling dynamics, shared history, and family tension headcanons between any two characters instantly."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                name: "Sibling Headcanon Generator",
+                url: "https://headcanonspace.com/sibling-headcanon-generator/",
+                applicationCategory: "UtilitiesApplication",
+                operatingSystem: "Web",
+                offers: {
+                  "@type": "Offer",
+                  price: "0",
+                  priceCurrency: "USD"
+                },
+                description: "Free tool for generating sibling dynamics, shared history, and family tension headcanons between any two characters instantly."
+              },
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  { "@type": "ListItem", position: 1, name: "Home", item: "https://headcanonspace.com/" },
+                  { "@type": "ListItem", position: 2, name: "Sibling Headcanon Generator", item: "https://headcanonspace.com/sibling-headcanon-generator/" }
+                ]
+              }
+            ]
           }),
         }}
       />
@@ -41,40 +97,14 @@ export default function SiblingHeadcanonGeneratorPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "What is a sibling headcanon generator?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "A sibling headcanon generator creates ideas about sibling dynamics, shared history, and family tension between any two characters — biological siblings, step-siblings, or found family bonds."
-                }
-              },
-              {
-                "@type": "Question",
-                name: "Does this work for found family dynamics?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Yes. The tool works for biological siblings, found family, and any bond with the emotional weight of siblinghood — even if the characters are not related by blood."
-                }
-              },
-              {
-                "@type": "Question",
-                name: "Can I use this for original characters?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Yes. Enter any two names — canon characters, OCs, or a mix. The tool adapts to any pairing."
-                }
-              },
-              {
-                "@type": "Question",
-                name: "Is this tool free?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Completely free. No signup required, no generation limits. Everything runs in your browser."
-                }
+            mainEntity: siblingFaqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer
               }
-            ]
+            }))
           }),
         }}
       />
@@ -404,24 +434,7 @@ export default function SiblingHeadcanonGeneratorPage() {
             </p>
           </div>
           
-          <FaqAccordion items={[
-            {
-              question: "What kind of sibling dynamics does this tool generate?",
-              answer: "The tool generates headcanons for any sibling dynamic: protective bonds, rival siblings, estranged pairs, found family relationships, and childhood habits that carried into adulthood."
-            },
-            {
-              question: "Can I use this for found family dynamics?",
-              answer: "Yes. Found family siblings work exactly the same way. The bond formed through time and crisis rather than biology, so enter any two names and the tool generates dynamics specific to that pair."
-            },
-            {
-              question: "Does this work for canon sibling pairs?",
-              answer: "Yes. Enter any canon sibling pair from any fandom, like anime, Marvel, fantasy, or games, and get headcanon ideas that extend what canon already established between them."
-            },
-            {
-              question: "Is this tool free?",
-              answer: "Yes. Completely free, no signup required, no generation limits. Everything runs in your browser, meaning nothing you type is saved anywhere."
-            }
-          ]} />
+          <FaqAccordion items={siblingFaqs} />
         </div>
       </section>
 

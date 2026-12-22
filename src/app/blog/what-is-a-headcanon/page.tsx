@@ -4,16 +4,36 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
-  description:
-    "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
+  description: "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
   alternates: {
     canonical: "https://headcanonspace.com/blog/what-is-a-headcanon/",
   },
   openGraph: {
     title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
-    description:
-      "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
-    url: "/blog/what-is-a-headcanon/",
+    description: "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
+    url: "https://headcanonspace.com/blog/what-is-a-headcanon/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "article",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "What Is a Headcanon? Meaning, Examples, Canon vs Fanon",
+    description: "Learn what a headcanon means, see 5 clear examples, and understand how canon, headcanon, and fanon differ in fandom writing.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -84,6 +104,7 @@ export default function WhatIsAHeadcanonPage() {
         mainEntityOfPage:
           "https://headcanonspace.com/blog/what-is-a-headcanon/",
         url: "https://headcanonspace.com/blog/what-is-a-headcanon/",
+        image: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
         inLanguage: "en",
         articleSection: "Blog Guides",
       },

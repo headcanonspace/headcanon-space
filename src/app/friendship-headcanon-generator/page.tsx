@@ -4,15 +4,36 @@ import RelationshipHeadcanonGenerator from "@/components/RelationshipHeadcanonGe
 
 export const metadata: Metadata = {
   title: "Friendship Headcanon Generator (Free & Instant)",
-  description:
-    "Explore platonic bonds, found family dynamics, and loyalty moments between any two characters. Free tool, no signup, works for any fandom — results in seconds.",
+  description: "Explore platonic bonds, found family dynamics, and loyalty moments between any two characters. Free tool, no signup, works for any fandom — results in seconds.",
   alternates: {
     canonical: "https://headcanonspace.com/friendship-headcanon-generator/",
   },
   openGraph: {
     title: "Friendship Headcanon Generator (Free & Instant)",
-    description: "Free friendship headcanon generator for platonic bonds, found family dynamics, and loyalty moments between any two characters. No signup, works for any fandom.",
-    url: "/friendship-headcanon-generator/",
+    description: "Explore platonic bonds, found family dynamics, and loyalty moments between any two characters. Free tool, no signup, works for any fandom — results in seconds.",
+    url: "https://headcanonspace.com/friendship-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Friendship Headcanon Generator (Free & Instant)",
+    description: "Explore platonic bonds, found family dynamics, and loyalty moments between any two characters. Free tool, no signup, works for any fandom — results in seconds.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -24,31 +45,30 @@ export default function FriendshipHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            name: "Platonic Headcanon Tool",
-            url: "https://headcanonspace.com/friendship-headcanon-generator/",
-            applicationCategory: "UtilitiesApplication",
-            operatingSystem: "Web",
-            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-            description:
-              "Generate instant platonic headcanon ideas for any two characters. Free, no signup, and built for fandom writers.",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                name: "Friendship Headcanon Generator",
+                url: "https://headcanonspace.com/friendship-headcanon-generator/",
+                applicationCategory: "UtilitiesApplication",
+                operatingSystem: "Web",
+                offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+                description:
+                  "Generate instant platonic headcanon ideas for any two characters. Free, no signup, and built for fandom writers.",
+              },
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  { "@type": "ListItem", position: 1, name: "Home", item: "https://headcanonspace.com/" },
+                  { "@type": "ListItem", position: 2, name: "Friendship Headcanon Generator", item: "https://headcanonspace.com/friendship-headcanon-generator/" },
+                ],
+              },
+            ],
           }),
         }}
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            name: "Platonic Headcanon Page",
-            url: "https://headcanonspace.com/friendship-headcanon-generator/",
-            description:
-              "Explore platonic bonds, found family dynamics, and loyalty moments between any two characters.",
-          }),
-        }}
-      />
+
 
       <section className="relative overflow-hidden" style={{ padding: "44px 0 24px", textAlign: "center", background: "var(--color-bg)" }}>
         <div className="relative mx-auto max-w-[820px] px-6">

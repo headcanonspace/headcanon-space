@@ -6,14 +6,36 @@ import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
   title: "Character Headcanon Generator for OCs — Free & Instant",
-  description: "Free character headcanon generator built for OC development and canon character exploration. Generate unique traits, habits, and backstory ideas for any character instantly. No signup.",
-  openGraph: {
-    title: "Character Headcanon Generator for OCs — Free & Instant",
-    description: "Free character headcanon generator built for OC development and canon character exploration. Generate unique traits, habits, and backstory ideas for any character instantly. No signup.",
-    url: "https://headcanonspace.com/character-headcanon-generator/",
-  },
+  description: "Generate character headcanons for fanfic, roleplay, and original characters. Pick a tone, get fresh ideas, and turn small details into scenes.",
   alternates: {
     canonical: "https://headcanonspace.com/character-headcanon-generator/",
+  },
+  openGraph: {
+    title: "Character Headcanon Generator for OCs — Free & Instant",
+    description: "Generate character headcanons for fanfic, roleplay, and original characters. Pick a tone, get fresh ideas, and turn small details into scenes.",
+    url: "https://headcanonspace.com/character-headcanon-generator/",
+    siteName: "HeadcanonSpace",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Character Headcanon Generator for OCs — Free & Instant",
+    description: "Generate character headcanons for fanfic, roleplay, and original characters. Pick a tone, get fresh ideas, and turn small details into scenes.",
+    images: [
+      {
+        url: "https://headcanonspace.com/assets/og-headcanonspace-1200x630.png",
+        alt: "HeadcanonSpace - Free Headcanon Generators and Writing Guides",
+      },
+    ],
   },
 };
 
@@ -44,13 +66,24 @@ export default function CharacterHeadcanonGeneratorPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "Character Headcanon Generator",
-            "url": "https://headcanonspace.com/character-headcanon-generator/",
-            "applicationCategory": "UtilitiesApplication",
-            "operatingSystem": "Web",
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "description": "Generate headcanons for any character instantly."
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "Character Headcanon Generator",
+                "url": "https://headcanonspace.com/character-headcanon-generator/",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Web",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "description": "Generate headcanons for any character instantly."
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://headcanonspace.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Character Headcanon Generator", "item": "https://headcanonspace.com/character-headcanon-generator/" }
+                ]
+              }
+            ]
           })
         }}
       />
@@ -111,7 +144,7 @@ export default function CharacterHeadcanonGeneratorPage() {
                 "name": "Can I save my headcanons?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Use the Save button to store results in your browser's local storage. They will remain after you close the tab."
+                  "text": "Yes. Use the Save button to store results in your browser's local storage. They will remain after you close the tab. If you want to explore the platonic bond between two characters, the friendship headcanon generator focuses specifically on shared dynamics and loyalty moments."
                 }
               }
             ]
